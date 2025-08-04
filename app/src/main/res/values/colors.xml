@@ -1,0 +1,38 @@
+<resources>
+    <!-- Warna Utama -->
+    <color name="colorPrimary">#0077C0</color>         <!-- Bar atas -->
+    <color name="colorPrimaryVariant">#16567D</color>
+    <color name="colorOnPrimary">#FFFFFF</color>       <!-- Tulisan atas -->
+
+    <!-- Warna Sekunder -->
+    <color name="colorSecondary">#D1EFFF</color>       <!-- Button -->
+    <color name="colorSecondaryVariant">#D1EFFF</color>
+    <color name="colorOnSecondary">#16567D</color>     <!-- Teks dalam button -->
+
+    <!-- Teks -->
+    <color name="text_primary">#000000</color>
+    <color name="text_number">#000000</color>
+    <color name="text_secondary">#2B5874</color>
+    <color name="hint_color">#61636B</color>
+
+    <!-- Background & Permukaan -->
+    <color name="background_main">#F1F1F1</color>      <!-- Latar utama -->
+    <color name="surface_color">#F1F3FF</color>
+    <color name="stroke">#0077C0</color>
+    <color name="background_detail">#FFFFFF</color>
+
+    <!-- Komponen -->
+    <color name="button_background">#D1EFFF</color>
+    <color name="icon_color">#16567D</color>
+    <color name="card_background">#16567D</color>
+
+    <!-- Navigasi -->
+    <color name="top_bar_color">#0077C0</color>
+    <color name="bottom_bar_color">#FFFFFF</color>
+
+
+
+
+
+
+</resources>

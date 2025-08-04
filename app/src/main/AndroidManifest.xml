@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PPID"
+        tools:targetApi="31">
+        <activity
+            android:name=".DetailSanggahanTigaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DetailSanggahanDuaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DetailSanggahanActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DetailPermohonanTigaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DetailPermohonanDuaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DetailPermohonanActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AjukanSanggahanActivity"
+            android:exported="true" />
+        <activity
+            android:name=".UbahKataSandiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HalamanBeritaLimaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HalamanBeritaEmpatActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HalamanBeritaTigaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HalamanBeritaDuaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".BeritaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DarkModeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".BerandaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".WakilGubernurLampungActivity"
+            android:exported="true" />
+        <activity
+            android:name=".SejarahLampungActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProfilPemimpinDaerahActivity"
+            android:exported="true" />
+        <activity
+            android:name=".GubernurLampungActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AlamatKantorActivity"
+            android:exported="true" />
+        <activity
+            android:name=".SemuaMenuActivity"
+            android:exported="true" />
+        <activity
+            android:name=".WaktuDanBiayaLayananActivity"
+            android:exported="true" />
+        <activity
+            android:name=".VisiMisiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TugasDanFungsiPPIDActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TataCaraPermohonanInformasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TataCaraPenyelesaianSengketaInfromasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TataCaraPengajuanKeberatanInformasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TataCaraPengaduanPenyalahgunaanWewenangActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TataCaraMemperolehInformasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".StrukturOrganisasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".StatistikKepuasanActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProfilDanSejarahPPIDActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MonevActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MaklumatPelayananActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LupaKataSandiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LaporanPPIDActivity"
+            android:exported="true" />
+        <activity
+            android:name=".KoordinasiRutinActivity"
+            android:exported="true" />
+        <activity
+            android:name=".KetentuanPenggunaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".InformasiSetiapSaatActivity"
+            android:exported="true" />
+        <activity
+            android:name=".InformasiSertaMertaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".InformasiBerkalaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".FAQActivity"
+            android:exported="true" />
+        <activity
+            android:name=".FormulirLayananInformasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DasarHukumActivity"
+            android:exported="true" />
+        <activity
+            android:name=".SanggahanPermohonanInformasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PermohonanSayaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".EditProfilActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AjukanPermohonanInformasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProfilPenggunaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AnggaranPengelolaanInformasiPemerintahProvinsiLampungActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LaporanKeuanganPemerintahDaerahActivity"
+            android:exported="true" />
+        <activity
+            android:name=".RKAActivity"
+            android:exported="true" />
+        <activity
+            android:name=".KanalRegulasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PedomanKepegawaianActivity"
+            android:exported="true" />
+        <activity
+            android:name=".StatistikKepegawaianActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProfilKepegawaianActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TransparansiKepegawaianActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PedomanPengelolaanAdministrasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PedomanOrganisasiActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PerjanjianKinerjaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LaporanKinerjaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".KalenderKerjaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DokumenPerencanaanActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TransparansiPerencanaanActivity"
+            android:exported="true" />
+        <activity
+            android:name=".TransparansiBarangJasaActivity"
+            android:exported="true" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LoginRegisterActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

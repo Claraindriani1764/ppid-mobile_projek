@@ -1,0 +1,551 @@
+<resources>
+    <string name="app_name">PPID Lampung</string>
+    <string name="logo_provinsi_lampung">Logo Provinsi Lampung</string>
+    <string name="logo_ppid">Logo PPID</string>
+    <string name="text_judul">PEJABAT PENGELOLA INFORMASI DAN DOKUMENTASI</string>
+    <string name="btn_masuk">MASUK</string>
+    <string name="btn_daftar">DAFTAR</string>
+    <string name="jdl_masuk">Masuk</string>
+    <string name="txt_masuk">Pastikan Anda Sudah Memiliki Akun</string>
+    <string name="inputUsernameMasuk">Nama Pengguna</string>
+    <string name="inputPasswordMasuk">Kata Sandi</string>
+    <string name="lupaPassword">Lupa Kata Sandi?</string>
+    <string name="checkboxRemember">Ingat Saya</string>
+    <string name="belumDaftar">Belum Punya Akun</string>
+    <string name="jdl_daftar">Daftar Akun</string>
+    <string name="txt_daftarInformasiPribadi">Informasi Pribadi</string>
+    <string name="inputNamaLengkap">Nama Lengkap</string>
+    <string name="inputNIK">NIK (Nomor Induk Kependudukan)</string>
+    <string name="inputAlamat">Alamat</string>
+    <string name="dropdownProvinsiLayout">Provinsi</string>
+    <string name="dropdownKotaLayout">Kota/Kabupaten</string>
+    <string name="inputNomorPonsel">Nomor Ponsel</string>
+    <string name="txt_daftarStatusPengguna">Status Pengguna</string>
+    <string name="radioPribadi">Pribadi</string>
+    <string name="radioLembaga">Lembaga</string>
+    <string name="txt_daftarInformasiLogin">Informasi Login</string>
+    <string name="informasiLoginBox"> <![CDATA[
+        Untuk dapat menggunakan fitur <b>PPID</b>, Anda harus memiliki <b>Email</b> Aktif dan <b>Password</b>.<br/>
+        Silakan tentukan Email Aktif<br/>
+        dan Password Anda
+    ]]> </string>
+    <string name="inputEmail">Email</string>
+    <string name="inputKonfirmasiPasswordDaftar">Konfirmasi Kata Sandi</string>
+    <string name="ketentuanPengguna">Ketentuan Pengguna</string>
+    <string name="trans_barangJasa">Transparansi \n Barang dan Jasa</string>"
+    <string name="btnBack">Kembali</string>
+    <string name="btnAplikasiLpse">Aplikasi LPSE</string>
+    <string name="trans_perencanaan">Transparansi Perencanaan</string>
+    <string name="btnDokPerencanaan">Dokumen Perencanaan</string>
+    <string name="btnKalenderKerja">Kalender Kerja</string>
+    <string name="infoDokPerencanaan">Dokumen Perencanaan Daerah Provinsi Lampung</string>
+    <string name="jdlDokumen1">1. Rencana Pembangunan Jangka Panjang Daerah (RPJPD) Provinsi Lampung Tahun 2005–2025</string>
+    "
+    <string name="btnDownload1">Download</string>
+    <string name="jdlDokumen2">2. Rencana Pembangunan Jangka Menengah Daerah (RPJMD) Provinsi Lampung Tahun 2019–2024</string>
+    <string name="jdlDokumen3">3. Rencana Kinerja Tahunan (RKT) Provinsi Lampung Tahun 2020</string>
+    <string name="jdlDokumen4">4. Indikator Kinerja Utama (IKU) Provinsi Lampung Tahun 2019–2024</string>
+    "
+    <string name="jdlDokumen5">5. Renstra Bappeda Provinsi Lampung 2019–2024</string>
+    <string name="jdlDokumen6">6. Renja dan Renstra OPD Provinsi Lampung 2019–2024</string>"
+    <string name="kalenderKerja">Kalender Kerja Provinsi Lampung</string>
+    <string name="laporanKinerja">Laporan Kinerja</string>
+    <string name="infoLaporanKinerja1">Laporan Kinerja Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="jdlLK1">RLPPD Tahun 2020</string>
+    <string name="jdlLK2">LAKIP Tahun 2020</string>
+    <string name="infoLaporanKinerja2">Laporan Kinerja Pemerintah Provinsi Lampung Tahun 2019"</string>
+    <string name="jdlLK3">RLPPD Tahun 2019</string>
+    <string name="jdlLK4">LAKIP Tahun 2019</string>
+    <string name="perjanjianKinerja">Perjanjian Kinerja</string>"
+    <string name="infoPerjanjianKinerja">Perjanjian Kinerja Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="jdlPK">Unduh Surat Perjanjian Kinerja</string>"
+    <string name="pedomanOrganisasi">Pedoman Organisasi</string>
+    <string name="infoPedomanOrganisasi">Pedoman Pengelolaan Organisasi Provinsi Lampung</string>"
+    <string name="jdlPedoman1">Peraturan daerah nomor 4 tahun 2019 tentang pembentukan dan susunan perangkat daerah provinsi lampung.</string>
+    <string name="jdlPedoman2">Peraturan gubernur nomor 56 tahun 2019 tentang kedudukan, susunan organisasi, tugas dan fungsi serta tatakerja perangkat daerah provinsi lampung.</string>
+    <string name="jdlPedoman3">Peraturan gubernur nomor 10 tahun 2020 tentang pembentukan, organisasi dan tata kerja cabang dinas dan unit pelaksana teknis daerah pada perangkat daerah provinsi lampung.</string>
+    <string name="jdlPedoman4">Peraturan gubernur nomor 35 tahun 2020 tentang perubahan atas peraturan gubernur lampung nomor 10 tahun 2020 tentang pembentukan, organisasi dan tata kerja cabang dinas dan unit pelaksana teknis daerah pada perangkat daerah provinsi lampung.</string>
+    <string name="jdlPedoman5">Peraturan gubernur nomor 11 tahun 2020 tentang pembentukan, organisasi dan tata kerja rumah sakit daerah pada dinas kesehatan provinsi lampung.</string>
+    <string name="pedomanPengelolaanAdm">Pedoman Pengelolaan \n Administrasi</string>
+    <string name="infoPedomanPengelolaanAdm">Pedoman Pengelolaan Administrasi Provinsi Lampung"</string>
+    <string name="jdlPedomanAdm1">Pergub No. 20 Tahun 2006 Tentang Pedoman Tata Naskah Dinas Di Lingkungan Pemerintahan</string>
+    <string name="jdlPedomanAdm2">Keputusan Gubernur No. 86 Tahun 2006 Tentang Pembentukan Tim Tata Naskah Dinas Dilingkungan Pemerintah</string>
+    <string name="jdlPedomanAdm3">Pergub No. 6 Tahun 2018 Tentang Perubahan Atas Peraturan Gubernur 31 Tahun 2017 Tentang Pendelegasian Wewenang Dan Pemberian Kuasa Menandatangani Keputusan Dan Surat-Surat Di Bidang Kepegawaian</string>
+    <string name="jdlPedomanAdm4">Pergub No. 57 Tahun 2016 Tentang Perubahan Keempat Atas Peraturan Gubernur 43 Tahun 2010 Tentang Pakaian Dinas Pegawai Negeri Sipil Di Lingkungan Pemerintah</string>
+    <string name="jdlPedomanAdm5">Pergub No. 18 Tahun 2016 Tentang Perubahan Ketiga Atas Peraturan Gubernur Komor 43 Tabun 2010 Tentang Pakaian Dinas Pegawai Negeri Sipil Di Lingkungan Pemerintah</string>
+    <string name="jdlPedomanAdm6">Pergub No. 42 Tahun 2015 Tentang Perubahan Kedua Peraturan Gubernur 43 Tabun 2010 Tentang Pakaian Dinas Pegawai Negeri Sipil Di Lingkungan Pemerintah</string>
+    <string name="jdlPedomanAdm7">Pergub No. 52 Tahun 2015 Tentang Petunjuk Teknis Pelaksanaan Pemberian/Penyerahan Bantuan Dana Dukungan Peningkatan Administrasi Pemerintahan Desa/Pekon/Kampung Dan Kelurahan Se- Tahun 2015</string>
+    <string name="jdlPedomanAdm8">No. 20 Tahun 2006 Tentang Pedoman Tata Naskah Dinas Di Lingkungan Pemerintahan</string>
+    <string name="trans_kepegawaian">Transparansi Kepegawaian</string>
+    <string name="btnProfilKepegawaian">Profil Kepegawaian</string>
+    <string name="btnStatistikKepegawaian">Statistik Kepegawaian</string>
+    <string name="btnPedomanKepegawaian">Pedoman Kepegawaian</string>
+    <string name="infoProfilKepegawaian">Profil Kepegawaian Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="unduhProfilKepegawaian">Unduh Profil Kepegawaian</string>
+    <string name="infoStatistikKepegawaian1">Statistik Kepegawaian Pemerintah Provinsi Lampung Tahun 2022</string>
+    <string name="jdlStatistik1">Statistik Pegawai Berdasarkan Golongan</string>
+    <string name="jdlStatistik2">Statistik Pegawai Berdasarkan Pendidikan</string>
+    <string name="jdlStatistik3">Statistik Pegawai Berdasarkan Jenis Kelamin</string>
+    <string name="jdlStatistik4">Statistik Pegawai Berdasarkan Jabatan</string>
+    <string name="jdlStatistik5">Statistik Pegawai Berdasarkan Usia</string>
+    <string name="jdlStatistik6">Statistik Pegawai Berdasarkan Agama</string>
+    <string name="infoStatistikKepegawaian2">Statistik Kepegawaian Pemerintah Provinsi Lampung Tahun 2021</string>
+    <string name="jdlStatistik7">Statistik Kepegawaian Tahun 2021</string>
+    <string name="jdlStatistik8">Statistik Kepegawaian Tahun 2020</string>
+    <string name="infoStatistikKepegawaian3">Statistik Kepegawaian Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="infoStatistikKepegawaian4">Statistik Kepegawaian Pemerintah Provinsi Lampung Tahun 2019</string>
+    <string name="jdlStatistik9">Statistik Kepegawaian Tahun 2019</string>
+    <string name="infoPedomanKepegawaian1">Regulasi</string>
+    <string name="jdlRegulasi1">Peraturan Kepegawaian Undang-Undang</string>
+    <string name="jdlRegulasi2">Peraturan Kepegawaian Peraturan Presiden</string>
+    <string name="jdlRegulasi3">Peraturan Kepegawaian - PP</string>
+    <string name="jdlRegulasi4">Peraturan Kepegawaian - Kepres</string>
+    <string name="jdlRegulasi5">Peraturan Kepegawaian - Perka BKN</string>
+    <string name="jdlRegulasi6">Peraturan Kepegawaian - SE</string>
+    <string name="infoPedomanKepegawaian2">SOP Kepegawaian di Lingkungan Pemerintah Provinsi Lampung</string>
+    <string name="jdlSOP1">SOP Pengusulan Satya Lencana Karya Satya</string>
+    <string name="jdlSOP2">SOP Updating Data Website</string>
+    <string name="jdlSOP3">SOP Penataan dan Penempatan Jabatan Fungsional Guru SMAN/SMKN di lingkungan Dinas Pendidikan dan Kebudayaan Provinsi Lampung</string>
+    <string name="jdlSOP4">SOP Penerbitan Surat Pengantar Persetujuan Teknis ke Kantor Regional V/Menteri Dalam Negeri</string>
+    <string name="jdlSOP5">SOP Mutasi Antar OPD di Lingkungan Pemerintah Provinsi Lampung</string>
+    <string name="jdlSOP6">SOP Pencetakan SK Mutasi Antar Kabupaten/Kota dalam satu Provinsi Lampung/ SK Mutasi dari Provinsi Lampung ke Kabupaten/Kota dalam Provinsi Lampung dan sebaliknya</string>
+    <string name="jdlSOP7">SOP Penerbitan Surat Usul Mutasi</string>
+    <string name="jdlSOP8">SOP Penerbitan Surat Persetujuan Mutasi</string>
+    <string name="jdlSOP9">SOP Peremajaan Data SIMPEG</string>
+    <string name="jdlSOP10">SOP Alih Tugas dari Luar Provinsi Lampung ke Dalam lingkungan Pemerintah Provinsi Lampung</string>
+    <string name="jdlSOP11">SOP Permohonan BAPERTARUM PNS</string>
+    <string name="jdlSOP12">SOP Kepala BKD</string>
+    <string name="jdlSOP13">SOP SOP Cuti Gubernur</string>
+    <string name="jdlSOP14">SOP Cuti Wakil Gubernur</string>
+    <string name="jdlSOP15">SOP Cuti Sekda</string>
+    <string name="jdlSOP16">SOP Kenaikan Pangkat PNS</string>
+    <string name="jdlSOP17">SOP Konversi NIP</string>
+    <string name="jdlSOP18">SOP Penataan dan Penempatan Jabatan Pelaksana</string>
+    <string name="btnKanalRegulasi">Kanal Regulasi KIP</string>
+    <string name="infoKanalRegulasi1">Peraturan Mengenai Pelayanan Informasi Publik</string>
+    <string name="jdlKanalRegulasi1">Peraturan Daerah Provinsi Lampung No. 7 Tahun 2024 Tentang Pelayanan Informasi Publik.</string>
+    <string name="jdlKanalRegulasi2">Peraturan Daerah Provinsi Lampung No.15 Tahun 2013 Tentang Pelayanan Informasi Publik.</string>
+    <string name="jdlKanalRegulasi3">Peraturan Gubernur Lampung No.20 Tahun 2017 Tentang SOP Pelayanan Publik PPID Provinsi Lampung.</string>
+    <string name="jdlKanalRegulasi4">Keputusan Gubernur Lampung G/276/V.14/HK/2017 tanggal 24 Mei 2017 tentang Pejabat Pengelola Informasi dan Dokumentasi (PPID) di Lingkungan Pemerintah Provinsi Lampung.</string>
+    <string name="jdlKanalRegulasi5">Keputusan Gubernur No. G/615/V.14/HK/2020 Tentang Pembentukan Tim Terpadu Koordinasi Layanan Call Center.</string>
+    <string name="jdlKanalRegulasi6">Keputusan Kepala Dinas Kominfotik No.800/122/V.14.02/2019 Tentang SOP Call Center.</string>
+    <string name="jdlKanalRegulasi7">SK Gubernur Lampung Nomor G/136/V.14/HK/2020 tentang Pengangkatan Anggota Komisi Informasi Provinsi Lampung Masa Jabatan 2020 - 2024</string>
+    <string name="jdlKanalRegulasi8">SK Gub No.G/181/B.07/HK/2021 Tentang Pembentukan Tim Pengelolaan Pengaduan Pelayanan Publik.</string>
+    <string name="infoKanalRegulasi2">Peraturan Pemerintah Pusat Mengenai Pelayanan Informasi Publik</string>
+    <string name="jdlKanalRegulasi9">Undang-undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik</string>
+    <string name="jdlKanalRegulasi10">Peraturan BPK Nomor 03 Tahun 2011 tentang Pengelolaan Informasi Publik</string>
+    <string name="jdlKanalRegulasi11">Peraturan Pemerintah Nomor 61 Tahun 2010 tentang pelaksanaan Undang-undang Nomor 14 Tahun 2008</string>
+    <string name="jdlKanalRegulasi12">Undang-Undang Nomor 25 Tahun 2009 Tentang Pelayanan Publik</string>
+    <string name="jdlKanalRegulasi13">Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2012 Tentang Pelaksanaan Undang-Undang Nomor 25 Tahun 2009 Tentang Pelayanan Publik</string>
+    <string name="jdlKanalRegulasi14">Peraturan Menteri Dalam Negeri Republik Indonesia Nomor 3 Tahun 2017 Tentang Pedoman Pengelolaan Pelayanan Informasi Dan Dokumentasi Kementerian Dalam Negeri Dan Pemerintah Daerah</string>
+    <string name="jdlKanalRegulasi15">Peraturan Komisi Informasi Nomor 1 Tahun 2010 Tentang Standar Layanan Informasi Publik</string>
+    <string name="jdlKanalRegulasi16">Peraturan Komisi Informasi Nomor 1 Tahun 2013 Tentang Prosedur Penyelesaian Sengketa Informasi Publik</string>
+    <string name="jdlKanalRegulasi17">Peraturan Komisi Informasi Nomor 1 Tahun 2017 Tentang Pengklasifikasian Informasi Publik</string>
+    <string name="jdlKanalRegulasi18">Peraturan Komisi Informasi Nomor 1 Tahun 2018 Tentang Standar Layanan Informasi Publik Desa</string>
+    <string name="jdlKanalRegulasi19">Peraturan Komisi Informasi Nomor 1 Tahun 2019 Tentang Standar Layanan dan Prosedur Penyelesaian Sengketa Informasi Pemilu dan Pemilihan</string>
+    <string name="jdlKanalRegulasi20">Peraturan Komisi Informasi Nomor 1 Tahun 2021 Tentang Standar Layanan Informasi Publik</string>
+    <string name="rencanaKerjaDanAnggaran">Rencana Kerja\n dan Anggaran</string>
+    <string name="infoRencanaKerjaDanAnggaran">RKA Pemerintah Provinsi Lampung</string>
+    <string name="RKA1">RKA Pemerintah Provinsi Lampung Tahun 2018</string>
+    <string name="RKA2">RKA Pemerintah Provinsi Lampung Tahun 2019</string>"
+    <string name="RKA3">RKA Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="RKA4">RKA Pemerintah Provinsi Lampung Tahun 2021</string>
+    <string name="RKA5">RKA SKPD/PPKD Pemerintah Provinsi Lampung Tahun 2022</string>
+    <string name="infoBawahRKA">(Berdasarkan Permendagri Nomor 77 tahun 2020, RKA SKPD dan PPKD Menjadi Satu Kesatuan)</string>
+    <string name="LKPemerintahDaerah">Laporan Keuangan\nPemerintah Daerah</string>
+    <string name="infoLKPemerintahDaerah1">Tahun 2022 (Audited)</string>
+    <string name="infoLKPemerintahDaerah2">Tahun 2021 (Audited)</string>
+    <string name="infoLKPemerintahDaerah3">Tahun 2020 (Audited)</string>
+    <string name="infoLKPemerintahDaerah4">Tahun 2019 (Audited)</string>
+    <string name="jdlLKPemerintahDaerah1">Laporan Keuangan Pemerintah Provinsi Lampung Tahun 2022</string>
+    <string name="jdlLKPemerintahDaerah2">Laporan Keuangan Pemerintah Provinsi Lampung Tahun 2021</string>
+    <string name="jdlLKPemerintahDaerah3">Laporan Keuangan Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="jdlLKPemerintahDaerah4">Laporan Keuangan Pemerintah Provinsi Lampung Tahun 2019</string>
+    <string name="AnggaranPengelolaanInformasi">Anggaran Pengelolaan Informasi\nPemerintah Provinsi Lampung</string>
+    <string name="infoAnggaranPengelolaanInformasi1">Tahun 2020</string>
+    <string name="infoAnggaranPengelolaanInformasi2">Tahun 2019</string>
+    <string name="jdlAnggaranPengelolaanInformasi1">Anggaran Pengelolaan Informasi Pemerintah Provinsi Lampung Tahun 2020</string>
+    <string name="jdlAnggaranPengelolaanInformasi2">Anggaran Pengelolaan Informasi Pemerintah Provinsi Lampung Tahun 2019</string>
+    <string name="profil">Profil</string>
+    <string name="txtProfileLabel">Profil Anda</string>
+    <string name="txtUserName">Shanks</string>
+    <string name="btnEditProfile">Edit Profil</string>
+    <string name="txtTema">Tema</string>
+    <string name="txtKeluar">Keluar</string>
+    <string name="AjukanPermohonanInformasi">Ajukan Permohonan\nInformasi</string>
+    <string name="informasiPermohonan">Informasi Permohonan Dokumen</string>
+    <string name="dropdownPilihInstansi">Pilih Instansi Yang Dituju</string>
+    <string name="jdlDokumenInformasi">Judul Dokumen Informasi</string>
+    <string name="tujuanInformasi">Tujuan Informasi</string>
+    <string name="caraMemperolehInformasi">Cara Memperoleh Informasi</string>
+    <string name="radioMelihat">Melihat</string>
+    <string name="radioMendengarkan">Mendengarkan</string>
+    <string name="radioMembaca">Membaca</string>
+    <string name="radioMencatat">Mencatat</string>
+    <string name="mendapatSalinanInformasi">Mendapat Salinan Informasi</string>
+    <string name="radioSoftcopy">Softcopy</string>
+    <string name="radioHardcopy">Hardcopy</string>
+    <string name="caraMendapatSalinanInformasi">Cara Mendapat Salinan Informasi</string>
+    <string name="radioMengambilLangsung">Mengambil Langsung</string>
+    <string name="radioFaksimili">Faksimili</string>
+    <string name="radioEmail">Email</string>
+    <string name="edit_profil">Edit Profil</string>
+    <string name="lengkapi_informasi_diri_anda">Lengkapi Informasi Diri Anda</string>
+    <string name="foto_profil">Foto Profil</string>
+    <string name="tombol_edit_foto_profil">Tombol Edit Foto Profil</string>
+    <string name="nama_lengkap">Nama Lengkap*</string>
+    <string name="masukkan_nama_lengkap">Masukkan Nama Lengkap Anda</string>
+    <string name="alamat">Alamat*</string>
+    <string name="masukan_alamat_lengkap_anda">Masukan Alamat Lengkap Anda</string>
+    <string name="telepon">Telepon*</string>
+    <string name="masukan_nomor_telepon">Masukan Nomor Telepon</string>
+    <string name="email">Email*</string>
+    <string name="masukan_email">Masukan Email</string>
+    <string name="pekerjaan">Pekerjaan*</string>
+    <string name="masukan_pekerjaan_anda">Masukan Pekerjaan Anda</string>
+    <string name="kata_sandi_jangan_diisi_jika_tidak_ingin_mengubah_kata_sandi">Kata Sandi* (Jangan diisi jika tidak ingin mengubah kata sandi)</string>
+    <string name="masukan_kata_sandi_baru">Masukan Kata Sandi Baru</string>
+    <string name="konfirmasi_kata_sandi">Konfirmasi Kata Sandi*</string>
+    <string name="masukan_ulang_kata_sandi_baru">Masukan Ulang Kata Sandi Baru</string>
+    <string name="simpan_perubahan">Simpan Perubahan</string>
+    <string name="permohonan_saya">Permohonan Saya</string>
+    <string name="judul_permohonan_asdfghjk">Judul Permohonan: asdfghjk</string>
+    <string name="id_permohonan_092736">ID Permohonan: 092736</string>
+    <string name="pada_09_11_2025">Pada: 09/11/2025</string>
+    <string name="proses">Proses</string>
+    <string name="selesai">Selesai</string>
+    <string name="_092738">092738</string>
+    <string name="_092737">092737</string>
+    <string name="_10_11_2025">10/11/2025</string>
+    <string name="id_permohonan_092737">ID Permohonan : 092737</string>
+    <string name="id_permohonan_092738">ID Permohonan : 092738</string>
+    <string name="pada_10_11_2025">Pada : 10/11/2025</string>
+    <string name="sanggahan_permohonan_informasi">Sanggahan Permohonan \nInformasi</string>
+    <string name="id_sanggahan_092738">ID Sanggahan : 092738</string>
+    <string name="sanggahan_asdfghjk">Sanggahan : asdfghjk</string>
+    <string name="pada_12_11_2025">Pada: 12/11/2025</string>
+    <string name="id_sanggahan_092737">ID Sanggahan : 092737</string>
+    <string name="pada_11_11_2025">Pada: 11/11/2025</string>
+    <string name="id_sanggahan_092736">ID Sanggahan : 092736</string>
+    <string name="padaa_10_11_2025">Pada: 10/11/2025</string>
+    <string name="id_sanggahan_092735">ID Sanggahan : 092735</string>
+    <string name="padaa_09_11_2025">Pada: 09/11/2025</string>
+    <string name="prosess">Proses</string>
+    <string name="selesaii">Selesai</string>
+    <string name="dasarHukumPPID">Dasar Hukum PPID</string>
+    <string name="pemerintah_provinsi_lampung_selaku_badan_publik_menyadari_bahwa_keterbukaan_informasi_kepada_publik_merupakan_salah_satu_langkah_mewujudkan_tata_kelola_pemerintahan_yang_baik_dan_bersih_good_governance_guna_meraih_kepercayaan_dari_publik">Pemerintah Provinsi Lampung selaku badan publik menyadari bahwa keterbukaan informasi kepada publik merupakan salah satu langkah mewujudkan tata kelola pemerintahan yang baik dan bersih (good governance) guna meraih kepercayaan dari publik.</string>
+    <string name="dasar_hukum_ppid_pemerintah_provinsi_lampung">Dasar Hukum PPID Pemerintah Provinsi Lampung</string>
+    <string name="keputusan_tersebut_mengalami_perubahan_pada_tahun_2017_melalui_surat_keputusan_gubernur_lampung_g_276_v_14_hk_2017_tanggal_24_mei_2017_tentang_pejabat_pengelola_informasi_dan_dokumentasi_ppid_di_lingkungan_pemerintah_provinsi_lampung_sebagai_payung_hukum_implementasi_keterbukaan_publik_di_lingkungan_pemerintah_provinsi_lampung_pada_tahun_2017_ditetapkan_peraturan_gubernur_lampung_nomor_20_tahun_2017_tentang_standar_operasional_prosedur_pelayanan_publik_pejabat_pengelola_informasi_dan_dokumentasi_provinsi_lampung">Keputusan tersebut mengalami perubahan pada Tahun 2017, melalui Surat Keputusan Gubernur Lampung G/276/V.14/HK/2017 tanggal 24 Mei 2017 tentang Pejabat Pengelola Informasi dan Dokumentasi (PPID) di Lingkungan Pemerintah Provinsi Lampung. Sebagai payung hukum implementasi keterbukaan publik di lingkungan Pemerintah Provinsi Lampung, pada tahun 2017 ditetapkan Peraturan Gubernur Lampung Nomor 20 Tahun 2017 tentang Standar Operasional Prosedur Pelayanan Publik Pejabat Pengelola Informasi dan Dokumentasi Provinsi Lampung.</string>
+    <string name="berawal_dari_keinginan_untuk_mendapatkan_kepercayaan_publik_tersebut_maka_pada_tahun_2010_pemerintah_provinsi_lampung_berupaya_mengimplementasikan_keterbukaan_informasi_publik_sesuai_ketentuan_uu_kip_yaitu_dengan_menerbitkan_surat_keputusan_gubernur_lampung_nomor_g_238_iii_07_hk_2010_tentang_pembentukan_tim_pengelola_informasi_dan_dokumentasi_dan_pejabat_pengelola_informasi_dan_dokumentasi_daerah_provinsi_lampung_tanggal_14_april_2010">Berawal dari keinginan untuk mendapatkan kepercayaan publik tersebut, maka pada tahun 2010, Pemerintah Provinsi Lampung berupaya mengimplementasikan keterbukaan Informasi Publik sesuai ketentuan UU KIP, yaitu dengan menerbitkan Surat Keputusan Gubernur Lampung Nomor : G/238/III.07/HK/2010 Tentang Pembentukan Tim Pengelola Informasi dan Dokumentasi dan Pejabat Pengelola Informasi dan Dokumentasi Daerah Provinsi Lampung tanggal 14 April 2010.</string>
+    <string name="unduh_disini">Unduh Disini</string>
+    <string name="formulirLayananInformasi">Formulir Layanan\nInformasi(Offline)</string>
+    <string name="infoFormulirLayanan">Formulir Layanan Informasi (Offline) PPID Utama Pemerintah Provinsi Lampung</string>
+    <string name="jdlFormulirLayanan1">1. Formulir Permohonan Informasi</string>
+    <string name="unduh_formulir_permohonan_informasi">Unduh Formulir Permohonan Informasi</string>
+    <string name="jdlFormulirLayanan2">2. Form Keberatan atas Permohonan Informasi</string>
+    <string name="jdlFormulirLayanan3">3. Formulir Pemberitahuan Tertulis</string>
+    <string name="jdlFormulirLayanan4">4. Formulir Surat Keputusan PPID Penolakan Permohonan Informasi</string>
+    <string name="FAQ">Frequently Asked Questions</string>
+    <string name="faq1"> 1. Dimana dan kapan informasi publik dapat diperoleh?</string>
+    <string name="jawabanfaq1"> Informasi publik dapat diperoleh masing-masing badan publik yang menguasai informasi yang diminta. Untuk informasi yang tersedia setiap saat, badan publik wajib memberikan respon maksimal 17 hari kerja setelah permintaan informasi diterima. Untuk informasi yang diumumkan secara berkala, badan publik wajib memberikan respon pada saat permintaan dilakukan. Sedangkan untuk informasi serta merta wajib diberikan secara cepat tanpa penundaan dan permintaan.</string>
+    <string name="faq2"> 2. Bagaimana memperoleh informasi publik Pemerintah Provinsi Lampung?</string>
+    <string name="jawabanfaq2">Dengan menghubungi Pejabat Pengelola Informasi dan Dokumentasi (PPID) Provinsi Lampung, Sekretariat PPID Provinsi Lampung \n\n
+    Jl. Robert Wolter Monginsidi no.69 Telukbetung, kode pos 35215 \n\n Tlp/Fax : (0721)475270 \n\n Email:ppidutamalampung@gmail.com</string>
+    <string name="faq3"> 3. Berapa lama informasi publik dapat diperoleh?</string>
+    <string name="jawabanfaq3"> Informasi publik dapat diperoleh paling lambat 17 (tujuh belas) hari kerja</string>
+    <string name="faq4"> 4. Berapa biaya untuk memperoleh informasi publik?</string>
+    <string name="jawabanfaq4"> PPID Provinsi Lampung dan PPID Pembantu menyediakan layanan informasi publik secara gratis (tidak dipungut biaya),Sedangkan untuk penggandaan atau perekaman, pengguna layanan informasi publik dapat melakukan penggandaan sendiri di tempat penyediaan jasa fotocopy yang berada di sekitar gedung sate didampingi oleh petugas layanan informasi atau menyiapkan media perekam elektronik lainnya untuk perekaman data informasinya. </string>
+    <string name="faq5"> 5. Jam berapa setiap harinya memberikan layanan informasinya? </string>
+    <string name="jawabanfaq5"> Jam layanan informasi dilaksanakan setiap hari kerja yaitu : \n\n
+    Senin - Kamis : 09.00 - 15.00 WIB \n\n
+    Istirahat : 12.00 - 13.00 WIB \n\n
+    Jumat : 09.00 - 15.00 WIB \n\n
+    Istirahat : 11.00 - 13.00 WIB \n\n </string>
+    <string name="faq6"> 6. Apakah UU KIP itu? </string>
+    <string name="jawabanfaq6"> UU KIP adalah undang-undang yang memberikan jaminan terhadap semua orang untuk memperoleh Informasi Publik dalam rangka mewujudkan serta meningkatkan peran serta aktif masyarakat dalam penyelenggaraan negara, baik pada tingkat pengawasan pelaksanaan penyelenggaraan negara maupun pada tingkat pelibatan masyarakat dalam proses pengambilan keputusan publik. </string>
+    <string name="faq7"> 7. Kapan UU KIP disahkan dan mulai berlaku? </string>
+    <string name="jawabanfaq7"> UU KIP disahkan pada 30 April 2008 dan mulai berlaku sejak 2 tahun diundangkan, yaitu pada 30 April 2010. </string>
+    <string name="faq8"> 8. Prinsip-prinsip apa yang dianut UU KIP? </string>
+    <string name="jawabanfaq8"> Prinsip-prinsip dalam UU KIP, yaitu: \n\n
+    1. Maximum Access Limited Exemption (MALE), yaitu: akses seluasluasnya terhadap Informasi Publik dengan pengecualian yang ketat dan terbatas; \n\n
+    2. Akses yang murah, cepat, tepat waktu, utuh, akurat, dan dengan cara yang sederhana; \n\n
+    3. Informasi Proaktif, artinya Badan Publik mengumumkan Informasi Publik tanpa harus dengan permohonan; \n\n
+    4. Penyelesaian sengketa yang cepat, kompeten, dan independen, artinya sengketa Informasi Publik diselesaikan dengan cepat oleh komisi yang independen (Komisi Informasi); \n\n
+    5. Pengenaan sanksi bagi penghambat akses Informasi Publik. </string>
+    <string name="faq9"> 9. Apa tujuan UU KIP? </string>
+    <string name="jawabanfaq9"> UU KIP bertujuan untuk: \n\n
+    1. menjamin hak warga negara untuk mengetahui rencana pembuatan kebijakan publik, program kebijakan publik, dan proses pengambilan keputusan publik, serta alasan pengambilan suatu keputusan publik; \n\n
+    2. mendorong partisipasi masyarakat dalam proses pengambilan kebijakan publik; \n\n
+    3. meningkatkan peran aktif masyarakat dalam pengambilan kebijakan publik dan pengelolaan Badan Publik yang baik; \n\n
+    4. mewujudkan penyelenggaraan negara yang baik, yaitu yang transparan, efektif dan efisien, akuntabel serta dapat dipertanggungjawabkan; \n\n 5. mengetahui alasan kebijakan publik yang memengaruhi hajat hidup Orang banyak;
+    6. mengembangkan ilmu pengetahuan dan mencerdaskan kehidupan bangsa; dan/atau \n\n
+    7. meningkatkan pengelolaan dan pelayanan informasi di lingkungan Badan Publik untuk menghasilkan layanan informasi yang berkualitas. </string>
+    <string name="informasiBerkala">Informasi Berkala</string>
+    <string name="infoInformasiBerkala">Informasi berkala yaitu informasi yang wajib disediakan dan bersifat terbuka, meliputi:</string>
+    <string name="jenis_informasi_berkala">Jenis Informasi Berkala</string>
+    <string name="teks_jenis_informasi_berkala">1. Profil yang meliputi seperti sejarah singkat, struktur organisasi, tujuan, kedudukan, tugas dan fungsi, program kerja, dan sebagainya;\n\n2. Informasi mengenai kegiatan dan kinerja Pemerintah Provinsi Lampung, Laporan Akuntabilitas Kinerja, dan sebagainya;\n\n3. Informasi mengenai laporan keuangan, seperti laporan realisasi anggaran, laporan pendapatan daerah, laporan pertanggungjawaban keuangan, dan sebagainya;\n\n4. Informasi lain yang diatur dalam peraturan perundangan;\n\n5. Informasi yang lebih detail atas permintaan pemohon.</string>
+    <string name="informasiSertaMerta">Informasi Serta Merta</string>
+    <string name="infoInformasiSertaMerta"> Informasi yang wajib diumumkan secara serta merta, yaitu informasi yang dapat mengancam hajat hidup orang banyak dan ketertiban umum, meliputi:</string>
+    <string name="teks_informasi_wajib_diumumkan">1. Informasi mengenai bencana alam, seperti: daerah potensi tsunami, gunung meletus, tanah longsor, banjir, dan sebagainya.\n\n2. Informasi mengenai limbah berbahaya, seperti: laporan hasil pemeriksaan limbah bahan kimia yang berada di sungai, laut atau daerah pemukiman.\n\n3. Informasi mengenai kebocoran reaktor nuklir, seperti penggunaan reaktor nuklir untuk pembangkit tenaga listrik.\n\n4. Informasi mengenai penggusuran lahan, seperti penggusuran lahan untuk kepentingan umum.\n\n5. Hal lain yang mengancam hajat hidup orang banyak.</string>
+    <string name="informasiSetiapSaat">Informasi Setiap Saat</string>
+    <string name="infoInformasiSetiapSaat">Informasi Tersedia Setiap Saat</string>
+    <string name="teks_informasi_tersedia_setiap_saat">Informasi publik yang wajib tersedia setiap saat, meliputi:\n\n1. Daftar seluruh informasi publik yang berada di bawah penguasaan Pemerintah Provinsi Lampung; tidak termasuk informasi yang dikecualikan;\n\n2. Hasil keputusan Pemerintah Provinsi Lampung dan latar belakang pertimbangannya;\n\n3. Seluruh kebijakan yang ada serta dokumen pendukungnya yang dapat dilihat dan/atau dibaca di SKPD;\n\n4. Rencana kerja program/kegiatan, termasuk perkiraan pengeluaran tahunan Pemerintah Provinsi Lampung dapat dilihat dan/atau dibaca di SKPD;\n\n5. Perjanjian Pemerintah Provinsi Lampung dengan pihak ketiga;\n\n6. Informasi dan kebijakan yang disampaikan Pejabat Pemerintah Provinsi Lampung dalam pertemuan yang terbuka untuk umum;\n\n7. Prosedur kerja pegawai Pemerintah Provinsi Lampung yang berkaitan dengan pelayanan masyarakat; dan/atau\n\n8. Laporan mengenai pelayanan akses informasi publik sebagaimana diatur dalam Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik.</string>
+    <string name="umum">Umum</string>
+    <string name="_3_pengguna_adalah_siapa_saja_yang_memanfaatkan_layanan_sip_ppid_baik_sebagai_individu_maupun_lembaga_n_n2_dengan_menggunakan_layanan_ini_pengguna_menyetujui_sepenuhnya_persyaratan_dan_ketentuan_layanan_yang_diuraikan_di_dalam_dokumen_ini_jika_pengguna_tidak_menyetujui_persyaratan_dan_ketentuan_layanan_ini_harap_jangan_gunakan_layanan_ini">1. Pengguna adalah siapa saja yang memanfaatkan layanan SIP PPID baik sebagai individu maupun lembaga.\n\n2. Dengan menggunakan Layanan ini Pengguna menyetujui sepenuhnya Persyaratan dan Ketentuan Layanan yang diuraikan di dalam dokumen ini. Jika Pengguna tidak menyetujui Persyaratan dan Ketentuan Layanan ini, harap jangan gunakan Layanan ini.</string>
+    <string name="_2_seluruh_sumber_data_dan_informasi_yang_disimpan_direkom_diolah_pada_layanan_ini_termasuk_validasi_dan_verifikasi_keabsahannya_sepenuhnya_menjadi_tanggung_jawab_dari_pengguna_layanan_n_n2_operasional_pengelolaan_seluruh_data_dan_informasi_mencakup_pemutakhiran_data_dan_informasi_dimaksud_sepenuhnya_menjadi_tanggung_jawab_dari_pengguna_sesuai_hak_akses_masing_masing_n_n3_pengguna_dilarang_mendistribusikan_data_dan_informasi_dari_layanan_ini_kepada_pihak_ketiga_kecuali_telah_mendapat_ijin_resmi_dan_tertulis_dari_pengelola_n_n4_pengguna_berkewajiban_memahami_dan_mematuhi_kebijakan_privasi_data_dan_informasi_dan_kebijakan_keamanan_yang_ditetapkan_oleh_pengelola">1. Seluruh sumber data dan informasi yang disimpan/direkom/diolah pada Layanan ini termasuk validasi dan verifikasi keabsahannya sepenuhnya menjadi tanggung jawab dari pengguna Layanan.\n\n2. Operasional pengelolaan seluruh data dan informasi mencakup pemutakhiran data dan informasi dimaksud sepenuhnya menjadi tanggung jawab dari Pengguna sesuai hak akses masing-masing.\n\n3. Pengguna dilarang mendistribusikan data dan informasi dari Layanan ini kepada pihak ketiga kecuali telah mendapat ijin resmi dan tertulis dari Pengelola.\n\n4. Pengguna berkewajiban memahami dan mematuhi Kebijakan Privasi Data dan Informasi dan Kebijakan Keamanan yang ditetapkan oleh pengelola.</string>
+    <string name="kebijakan_privasi_data_amp_informasi"><![CDATA[Kebijakan Privasi Data & Informasi]]></string>
+    <string name="_1_untuk_menggunakan_layanan_pengguna_akan_diberikan_sebuah_akun_tertentu_sesuai_dengan_prosedur_yang_berlaku_pengguna_dilarang_menggunakan_akun_milik_pihak_lain_tanpa_izin_n_n2_pengelola_akan_mengakhiri_akses_akun_pengguna_layanan_bila_menurut_pertimbangan_pengelola_bahwa_pengguna_telah_melanggar_persyaratan_dan_ketentuan_layanan_n_n3_saat_melakukan_proses_permintaan_dan_aktivasi_akun_pengguna_harus_memberikan_informasi_yang_lengkap_dan_akurat_pengguna_secara_sendiri_bertanggung_jawab_atas_aktivitas_yang_dilakukan_akun_miliknya_dan_berkewajiban_mengamankan_kata_sandi_yang_dimilikinya_n_n4_pengguna_berkewajiban_segera_melaporkan_pengelola_apabila_terjadi_penyimpangan_keamanan_atau_penggunaan_tanpa_izin_atas_akun_miliknya_n_n5_pengelola_tidak_dapat_dimintakan_pertanggungjawaban_atas_kerugian_akibat_penggunaan_akun_pengguna_oleh_pihak_lain_pengguna_bertanggung_jawab_penuh_atas_kerugian_akibat_penggunaan_akun_pengguna_oleh_pihak_lain">1. Untuk menggunakan Layanan, Pengguna akan diberikan sebuah akun tertentu sesuai dengan prosedur yang berlaku. Pengguna dilarang menggunakan akun milik pihak lain tanpa izin.\n\n2. Pengelola akan mengakhiri akses akun Pengguna Layanan bila menurut pertimbangan Pengelola bahwa Pengguna telah melanggar Persyaratan dan Ketentuan Layanan.\n\n3. Saat melakukan proses permintaan dan aktivasi akun, Pengguna harus memberikan informasi yang lengkap dan akurat. Pengguna secara sendiri bertanggung jawab atas aktivitas yang dilakukan akun miliknya, dan berkewajiban mengamankan kata sandi yang dimilikinya.\n\n4. Pengguna berkewajiban segera melaporkan Pengelola apabila terjadi penyimpangan keamanan atau penggunaan tanpa izin atas akun miliknya.\n\n5. Pengelola tidak dapat dimintakan pertanggungjawaban atas kerugian akibat penggunaan akun Pengguna oleh pihak lain. Pengguna bertanggung jawab penuh atas kerugian akibat penggunaan akun Pengguna oleh pihak lain.</string>
+    <string name="perubahan_aturan">Perubahan Aturan</string>
+    <string name="_5_">1. Kebijakan Pengelola memainkan peranan penting dalam mempertahankan pengalaman positif bagi Pengguna. Harap patuhi kebijakan tersebut saat menggunakan Layanan ini. Saat Pengelola diberi tahu tentang kemungkinan pelanggaran kebijakan, kami dapat meninjau dan mengambil tindakan, termasuk membatasi atau menghentikan akses pengguna ke Layanan ini.\n\n2. Pengelola dapat memperbaiki, menambah, atau mengurangi ketentuan ini setiap saat, dengan atau tanpa pemberitahuan sebelumnya. Pengguna diharapkan memahami Persyaratan dan Ketentuan Layanan ini sewaktu-waktu. Seluruh Pengguna terikat dan tunduk kepada ketentuan yang telah diperbaiki/ditambah/dikurangi oleh Pengelola.</string>
+    <string name="KoordinasiRutin">Koordinasi Rutin</string>
+    <string name="infoKoordinasiRutin">Koordinasi Rutin PPID Utama Pemprov Lampung</string>
+    <string name="jdlKoordinasi1">1. KOORDINASI RUTIN PENYUSUNAN DIP DAN DIK (2021)</string>
+    <string name="jdlKoordinasi2">2. KOORDINASI RUTIN MELALUI GROUP WA TENTANG UPLOAD SOSMED PPID UTAMA DAN PPID PEMBANTU (2021)</string>
+    <string name="jdlKoordinasi3">3. KOORDINASI RUTIN MELALUI GROUP WA TENTANG LAPORAN PPID (2021)</string>
+    <string name="jdlKoordinasi4">4. RAPAT KOORDINASI PPID DILINGKUNGAN PEMPROV. LAMPUNG (2020)</string>
+    <string name="jdlKoordinasi5">5. DIALOG PUBLIK PPID DAN MASYARAKAT (2020)</string>
+    <string name="jdlKoordinasi6">6. DISKUSI PPID DAN MASYARAKAT (2020)</string>
+    <string name="laporanPPID">Laporan PPID</string>
+    <string name="PPIDUtama">PPID Utama</string>
+    <string name="jdlUtama1">Tahun 2019</string>
+    <string name="jdlUtama2">Tahun 2020</string>
+    <string name="jdlUtama3">Tahun 2021</string>
+    <string name="jdlUtama4">Tahun 2022</string>
+    <string name="komisiInformasi">Komisi Informasi</string>
+    <string name="jdlKomisiInformasi">Laporan Tahunan Komisi Informasi Provinsi Lampung Tahun 2021</string>
+    <string name="PPIDPelaksana">PPID Pelaksana</string>
+    <string name="laporanPelayanan">Laporan Pelayanan Informasi</string>
+    <string name="lupaKataSandi">Lupa Kata Sandi</string>
+    <string name="resetKataSandi">Reset Kata Sandi</string>
+    <string name="petunjukKataSandi">Silahkan masukkan alamat email anda yang terdaftar pada akun, agar kami kirimkan tautan untuk reset kata sandi akun anda.</string>
+    <string name="kirim_tautan_reset_kata_sandi">Kirim Tautan Reset Kata Sandi</string>
+    <string name="maklumatPelayanan">Maklumat Pelayanan</string>
+    <string name="infoMaklumatPelayanan">Maklumat Pelayanan Keterbukaan Informasi Publik Provinsi Lampung</string>
+    <string name="monev">Monev</string>
+    <string name="monevKIP">Monev KIP</string>
+    <string name="_1_keputusan_komisi_informasi_pusat_republik_indonesia_nomor_09_kep_kip_xii_2022_tentang_hasil_monitoring_dan_evaluasi_keterbukaan_informasi_publik_pada_badan_publik_tahun_2022">1. KEPUTUSAN KOMISI INFORMASI PUSAT REPUBLIK INDONESIA NOMOR: 09 /KEP/KIP/XII/2022 TENTANG HASIL MONITORING DAN EVALUASI KETERBUKAAN INFORMASI PUBLIK PADA BADAN PUBLIK TAHUN 2022</string>
+    <string name="_2_keputusan_komisi_informasi_pusat_republik_indonesia_nomor_10_kep_kip_x_2021_tentang_hasil_monitoring_dan_evaluasi_keterbukaan_informasi_publik_pada_badan_publik_tahun_2021">2. KEPUTUSAN KOMISI INFORMASI PUSAT REPUBLIK INDONESIA NOMOR: 10 /KEP/KIP/X/2021 TENTANG HASIL MONITORING DAN EVALUASI KETERBUKAAN INFORMASI PUBLIK PADA BADAN PUBLIK TAHUN 2021</string>
+    <string name="_3_keputusan_komisi_informasi_pusat_republik_indonesia_nomor_10_kep_kip_x_2021_tentang_hasil_monitoring_dan_evaluasi_keterbukaan_informasi_publik_pada_badan_publik_tahun_2020">3. KEPUTUSAN KOMISI INFORMASI PUSAT REPUBLIK INDONESIA NOMOR: 10 /KEP/KIP/X/2021 TENTANG HASIL MONITORING DAN EVALUASI KETERBUKAAN INFORMASI PUBLIK PADA BADAN PUBLIK TAHUN 2020</string>
+    <string name="monev_spbe">Monev SPBE</string>
+    <string name="_1_hasil_pemantauan_dan_evaluasi_sistem_pemerintahan_berbasis_elektronik_pada_instansi_pusat_dan_pemerintah_daerah_tahun_2022">1. HASIL PEMANTAUAN DAN EVALUASI SISTEM PEMERINTAHAN BERBASIS ELEKTRONIK PADA INSTANSI PUSAT DAN PEMERINTAH DAERAH TAHUN 2022</string>
+    <string name="profilDanSejarahPPID">Profil dan Sejarah PPID</string>
+    <string name="profil_ppid_text"> Profil PPID </string>
+    <string name="detailprofilppid"> Undang Undang No 14 Tahun 2008 tentang Keterbukaan Informasi Publik (KIP) mengamanatkan, setiap Badan Publik Pemerintah maupun Badan Publik Non Pemerintah mempunyai kewajiban untuk menyediakan Informasi Publik yang berada di bawah kewenangannya kepada masyarakat dengan cepat, actual, tepat waktu , biaya ringan dan cara sederhana.\n\nSisi lain Undang Undang Keterbukaan Informasi Publik, menuntut kinerja Badan Publik yang transparan, efektif, efesien dan akuntabel. Oleh karena itu pelayanan informasi publiK harus mendapat perhatian yang serius bagi kita semua sebagai Badan Publik penyedia informasi, dengan meningkatkan pengelolaan informasi yang berkualitas serta memberikan pelayanan dan menyediakan informasi public yang mudah diakses oleh masyarakat.\n\nUntuk tujuan inilah setiap Badan Publik wajib menunjuk Pejabat Pengelola Informasi dan Dokumentasi (PPID), yang tugas pokok dan fungsinya adalah bertanggung jawab di bidang penyimpanan, pendokumentasian, penyediaan dan pelayanan informasi. \n\nDi tingkat Provinsi Lampung, PPID ditetapkan dengan Surat Keputusan Gubernur Lampung Nomor G/276/V.14/HK/2017 dan untuk Badan Publik SKPD di lingkungan Pemerintah Provinsi Lampung sebagai PPID Pembantu/SKPD ditetapkan dengan surat Keputusan Kepala Badan Publik/SKPD. \n\nDemikian di tingkat Kabupaten dan Kota di Provinsi Lampung, PPID Kabupaten/Kota ditetapkan dengan Surat Keputusan Bupati atau Walikota, sedangkan Badan Publik / SKPD di lingkungan Pemerintah Kabupaten atau Kota sebagai PPID Pembantu/SKPD ditetapkan dengan Surat Keputusan Kepala Badan Publik /SKPD. </string>
+    <string name="sejarah_ppid_text"> Sejarah PPID </string>
+    <string name="detailsejarahppid"> Pemerintah Provinsi Lampung selaku badan publik menyadari bahwa keterbukaan informasi kepada publik merupakan salah satu langkah mewujudkan tata kelola pemerintahan yang baik dan bersih (good governance) guna meraih kepercayaan dari publik. /n/nBerawal dari keinginan untuk mendapatkan kepercayaan publik tersebut, maka pada tahun 2010, Pemerintah Provinsi Lampung berupaya mengimplementasikan keterbukaan Informasi Publik sesuai ketentuan UU KIP, yaitu dengan menerbitkan Surat Keputusan Gubernur Lampung Nomor : G/238/III.07/HK/2010 Tentang Pembentukan Tim Pengelola Informasi dan Dokumentasi dan Pejabat Pengelola Informasi dan Dokumentasi Daerah Provinsi Lampung tanggal 14 April 2010. \n\nKeputusan tersebut mengalami perubahan pada Tahun 2017, melalui Surat Keputusan Gubernur Lampung G/276/V.14/HK/2017 tanggal 24 Mei 2017 tentang Pejabat Pengelola Informasi dan Dokumentasi (PPID) di Lingkungan Pemerintah Provinsi Lampung. \n\nSebagai payung hukum implementasi keterbukaan publik di lingkungan Pemerintah Provinsi Lampung, pada tahun 2017 ditetapkan Peraturan Gubernur Lampung Nomor 20 Tahun 2017 tentang Standar Operasional Prosedur Pelayanan Publik Pejabat Pengelola Informasi dan Dokumentasi Provinsi Lampung. </string>
+    <string name="layananKepuasan"> Layanan\nKepuasan Masyarakat </string>
+    <string name="intro_kepuasan"> Partisipasi masyarakat untuk ikut mengawasi, memberikan masukan dan saran untuk peningkatan kualitas pelayanan pengelolaan informasi sangat dibutuhkan. Untuk itu PPID Provinsi Lampung mengharapkan kesediaan seluruh pemohon dan pengguna informasi publik untuk dapat mengisi survey layanan kepuasan masyarakat. Berikut rating saat ini : </string>
+    <string name="penjelasanintrokepuasan"> PPID Provinsi Lampung mengoptimalkan keterbukaan informasi publik untuk mendorong tercipatanya Pemerintahan yang partisipatif. Untuk itu setiap pemohon informasi yang menyampaikan permohonan informasi melalui aplikasi PPID dapat mengisi survey kepuasan layanan untuk menilai tanggapan yang disampaikan oleh PPID Provinsi Lampung. Setiap input yang disampaikan masyarakat merupakan umpan balik (feedback) yang sangat berarti untuk perbaikan dan peningkatan kualitas pelayanan informasi publik secara berkelanjutan. </string>
+    <string name="statistiklayananinformasipublik"> Statistik Layanan Informasi Publik </string>
+    <string name="strukturOrganisasi">Struktur Organisasi</string>
+    <string name="infoStrukturOrganisasi">Struktur Organisasi PPID Pemerintah Provinsi Lampung</string>
+    <string name="deskripsistrukturorganisasi"><![CDATA[Struktur Organisasi PPID Utama Pemerintah Provinsi Lampung berdasarkan Surat Keputusan Gubernur Lampung G/276/V.14/HK/2017 tanggal 24 Mei 2017 tentang   Pejabat Pengelola Informasi dan Dokumentasi (PPID) di Lingkungan Pemerintah Provinsi Lampung]]></string>
+    <string name="tataCaraMemperolehInformasi">Tata Cara\nMemperoleh Informasi</string>
+    <string name="teks_tata_cara_permohonan_informasi_sederhana">Alur Layanan Informasi Publik</string>
+    <string name="teks_detail_tata_cara_permohonan">
+        Untuk memenuhi dan melayani permintaan dan kebutuhan pemohon/pengguna informasi publik, PPID melalui desk layanan informasi publik, memberikan layanan langsung dan layanan melalui media cetak dan elektronik (website):\n\n
+        <b> A. Layanan informasi secara langsung, yaitu layanan informasi publik yang dikategorikan wajib tersedia setiap saat, dengan mekanisme pelayanan sebagai berikut:</b>\n\n
+        1. Pemohon informasi datang ke desk layanan informasi mengisi formulir permintaan informasi dengan melampirkan foto copy KTP pemohon dan pengguna informasi, bagi lembaga publik/ormas dilengkapi foto copi akta pendirian yang dikeluarkan oleh Kementerian Hukum dan Hak Asasi Manusia (Kemen Hum dan Ham) , surat keterangan terdaftar di Bakesbangpol Provinsi Lampung/setempat, surat keterangan domisili, serta AD /ART lembaga publik/ormas. Maksud dan tujuan permintaan informasi harus jelas penggunaannya / logis serta materi atau informasi yang diminta maksimal 2 (dua) tahun anggaran dan berlaku mundur dari tahun anggaran yang sedang berjalan.\n\n
+        2. Petugas memberikan tanda bukti penerimaan permintaan informasi publik kepada pemohon informasi publik, setelah persayaratan permohonan dilengkapi atau dinyatakan lengkap.\n\n
+        3. Petugas memproses permintaan pemohon informasi publik sesuai dengan formulir permintaan informasi publik yang telah ditandatangani oleh pemohon informasi publik.\n\n
+        4. Petugas menyerahkan informasi sesuai dengan yang diminta oleh pemohon/pengguna informasi. Jika informasi yang diminta masuk dalam kategori dikecualikan, PPID menyampaikan alasan sesuai dengan ketentuan peraturan perundangan yang berlaku.\n\n
+        5. Petugas memberikan Tanda Bukti Penyerahan Informasi Publik (berita acara penerimaan informasi publik) kepada Pengguna Informasi Publik.\n\n
+        6. Petugas membukukan dan mencatat permohonan informasi publik yang masuk tersebut.\n\n
+        <b> B. Layanan informasi melalui media baik online maupun cetak, yaitu informasi publik yang tersedia dan diumumkan secara berkala dilayani melalui website ppid.lampungprov.go.id atau website masing masing PD dan media cetak yang tersedia.</b> </string>
+    <string name="tataCaraPengaduanPenyalahgunaan">Tata Cara Pengaduan\nPenyalahgunaan Wewenang</string>
+    <string name="intropengaduanwewenang"> Dalam rangka membangun kepercayaan publik terhadap pelayanan publik yang diselenggarakan Pemerintah Provinsi Lampung, perlu dilakukan penataan pelayanan diantaranya membangun fasilitas kepada publik, serta peningkatan kinerja. Masyarakat dapat menyampaikan laporan langsung apabila ada keluhan terhadap penyalahgunaan wewenang terhadap semua tindakan pejabat publik dalam menjalankan tugas dan fungsinya. </string>
+    <string name="introkontak"> Berikut kontak yang bisa anda hubungi jika terdapat penyalahgunaan wewenang pejabat publik di Lingkungan Pemerintah Provinsi Lampung. Untuk Pengaduan dapat menghubungi: </string>
+    <string name="namainstansi"> Pemerintah Provinsi Lampung </string>
+    <string name="alamatinstansi">  Jl. Wolter Monginsidi No. 69 Telukbetung Bandarlampung 35215 \n\nEmail :info@lampungprov.go.id \n\nTelepon:0721-475270 \n\nCall Center:+628117905000 </string>
+    <string name="call_center_link_text"> Call Center Link </string>
+    <string name="lapor_link_text"> Lapor Link </string>
+    <string name="tataCaraPengajuanKeberatan">Tata Cara Pengajuan\nKeberatan Informasi</string>
+    <string name="mekanismePengajuan">Mekanisme Pengajuan Keberatan Informasi</string>
+    <string name="tataCaraPenyelesaianSengketa">Tata Cara Penyelesaian\nSengketa Informasi</string>
+    <string name="notenarahubung"><b>Narahubung: </b>\n\nCall Center Pemerintah Provinsi Lampung: \n\n0811 790 5000 \n\nPPID Utama Provinsi Lampung: \n\n(0721) 475270 </string>
+    <string name="tataCaraPermohonan">Tata Cara\nPermohonan Informasi</string>
+    <string name="tugasDanFungsi">Tugas dan Fungsi PPID</string>
+    <string name="deskripsitugas1">Pejabat Pengelola Informasi dan Dokumentasi Utama mempunyai tugas sebagai berikut:</string>
+    <string name="penjelasantugas1">a. Menyusun dan melaksanakan kebijakan informasi dan dokumentasi;\n
+b.Menyusun laporan pelaksanaan kebijakan informasi dan dokumentasi;\n
+c.Mengoordinasikan dan mengonsolidasikan pengumpulan bahan informasi dan dokumentasi dari PPID Pembantu;\n
+d.Menyimpan, mendokumentasikan, menyediakan, dan memberikan pelayanan informasi dan dokumentasi kepada publik;\n
+e.Melakukan verifikasi bahan informasi dan dokumentasi publik;\n
+f.Melakukan uji konsekuensi atas informasi dan dokumentasi yang dikecualikan;\n
+g.Melakukan pemuktakhiran informasi dan dokumentasi;\n
+h.Menyediakan informasi dan dokumentasi untuk diakses oleh masyarakat;\n
+i.Melakukan pembinaan, pengawasan, evaluasi, dan monitoring atas pelaksanaan kebijakan informasi dan dokumentasi yang dilakukan oleh PPID Pembantu;\n
+j.Melaksanakan rapat koordinasi dan rapat kerja secara berkala dan/atau sesuai dengan kebutuhan;\n
+k.Mengesahkan informasi dan dokumentasi yang layak untuk dipublikasikan; menugaskan PPID Pembantu dan/atau Pejabat Fungsional untuk mengumpulkan, mengelola, memelihara informasi dan dokumentasi; \n
+l.Membentuk tim fasilitasi penanganan sengketa informasi yang ditetapkan dengan Keputusan Kepala Daerah.</string>
+    <string name="deskripsitugas2">Pejabat Pengelola Informasi dan Dokumentasi Pembantu mempunyai tugas sebagai berikut:</string>
+    <string name="penjelasantugas2">a. Membantu PPID Utama melaksanakan tanggungjawab, tugas dan kewenangannya; \nb.Menyampaikan informasi dan dokumentasi kepada PPID Utama dilakukan paling sedikit 6 (enam) bulan sekali atau sesuai kebutuhan: \nc.Melaksanakan kebijakan teknis informasi dan dokumentasi sesuai dengan tugas pokok dan fungsinya; \nd.Menjamin ketersedian dan akselerasi layanan informasi dan dokumentasi bagi pemohon informasi secara cepat, tepat, berkualitas dengan mengedepankan prinsip-prinsip pelayanan prima; \ne.Mengumpulkan, mengolah dan mengompilasi bahan dan data lingkup komponen dilingkungan Perangkat Daerah dilingkungan Pemerintah Provinsi Lampung menjadi bahan informasi publik; dan \nf.Menyampaikan laporan pelaksanaan kebijakan teknis dan pelayanan informasi dan dokumentasi kepada PPID Utama secara berkala dan sesuai kebutuhan.</string>
+    <string name="visiMisi">Visi dan Misi PPID</string>
+    <string name="visi_dan_misi_ppid_provinsi_lampung">Visi dan Misi PPID Provinsi Lampung</string>
+    <string name="waktuDanBiayaLayanan">Waktu dan Biaya Layanan</string>
+    <string name="waktu_dan_biaya_layanan_ppid">Waktu dan Biaya Layanan PPID</string>
+    <string name="semuaFitur">Semua Fitur</string>
+    <string name="ikon_profil_pemprov">Ikon Profil Pemprov</string>
+    <string name="ikon_profil_ppid">Ikon Profil PPID</string>
+    <string name="ikon_visi_misi_ppid">Ikon Visi Misi PPID</string>
+    <string name="ikon_struktur_organisasi">Ikon Struktur Organisasi</string>
+    <string name="ikon_dasar_hukum_ppid">Ikon Dasar Hukum PPID</string>
+    <string name="ikon_tugas_amp_fungsi"><![CDATA[Ikon Tugas & Fungsi]]></string>
+    <string name="ikon_maklumat_pelayanan">Ikon Maklumat Pelayanan</string>
+    <string name="ikon_waktu_amp_biaya"><![CDATA[Ikon Waktu & Biaya]]></string>
+    <string name="ikon_berita">Ikon Berita</string>
+    <string name="ikon_pengumuman">Ikon Pengumuman</string>
+    <string name="ikon_informasi_kantor">Ikon Informasi Kantor</string>
+    <string name="ikon_faq">Ikon FAQ</string>
+    <string name="nav_home_text">Beranda</string>
+    <string name="nav_menu_text">Menu</string>
+    <string name="nav_profile_text">Profil</string>
+    <string name="nav_home_description">nav_home_description</string>
+    <string name="nav_menu_description">nav_menu_description</string>
+    <string name="nav_profile_description">nav_profile_description</string>
+    <string name="profil_pemprov">Profil\nPemprov</string>
+    <string name="profil_ppid">Profil\nPPID</string>
+    <string name="visi_misi_ppid">Visi Misi\nPPID</string>
+    <string name="struktur_organisasi">Struktur\nOrganisasi</string>"
+    <string name="dasar_hukum">Dasar Hukum\nPPID</string>
+    <string name="tugas_fungsi">Tugas &amp; Fungsi</string>
+    <string name="maklumat_pelayanan">Maklumat\nPelayanan</string>
+    <string name="waktu_biaya">Waktu &amp; Biaya</string>
+    <string name="berita">Berita &amp;\nPengumuman</string>
+    <string name="pengumuman">Pengumuman</string>
+    <string name="informasi">Informasi</string>
+    <string name="informasi_kantor">Informasi\nKantor</string>
+    <string name="faq">FAQ</string>
+    <string name="tombol_kembali1">Tombol kembali</string>
+    <string name="alamatKantor">Alamat Kantor</string>
+    <string name="profilPemimpinDaerah">Profil Pemimpin Daerah</string>
+    <string name="gubernur">Gubernur Lampung</string>
+    <string name="sejarahLampung">Sejarah Lampung</string>
+    <string name="textSejarahLampung">Provinsi Lampung lahir pada tanggal 18 Maret 1964 dengan ditetapkannya Peraturan Pemerintah Nomor 3 Tahun 1964 yang kemudian menjadi Undang-Undang Nomor 14 Tahun 1964. Sebelum itu, Provinsi Lampung merupakan Karesidenan yang tergabung dengan Provinsi Sumatera Selatan.
+
+Kendati sebelum 18 Maret 1964 Lampung secara administratif masih merupakan bagian dari Provinsi Sumatera Selatan, namun jauh sebelum Indonesia merdeka, daerah ini telah menunjukkan potensi besar serta memiliki corak budaya khas yang menambah kekayaan adat Nusantara. Pada masa VOC, Lampung juga menjadi incaran penjajahan Belanda.
+
+Saat Banten dipimpin Sultan Agung Tirtayasa (1651–1683), wilayah itu berkembang sebagai pusat perdagangan yang menyaingi VOC. Upaya perluasan kekuasaan Sultan Agung dihambat oleh VOC yang bercokol di Batavia. Sultan Haji, putra Sultan Agung, yang menggantikan kedudukan ayahnya, berselisih paham dengan ayahnya dan meminta bantuan VOC dengan imbalan menyerahkan penguasaan Lampung. Akhirnya, pada 7 April 1682, Sultan Agung disingkirkan dan Sultan Haji menjadi Sultan Banten.
+
+Hasil perundingan Sultan Haji dan VOC adalah piagam tertanggal 27 Agustus 1682, yang menyatakan bahwa pengawasan perdagangan rempah-rempah di Lampung diserahkan kepada VOC, sekaligus memberinya hak monopoli perdagangan di sana.
+
+Pada 29 Agustus 1682, armada VOC dan Banten di bawah pimpinan Vander Schuur berlabuh di Tanjung Tiram membawa surat mandat dari Sultan Haji. Ekspedisi ini gagal karena tidak mendapatkan lada. Banyak penguasa Lampung masih mengakui Sultan Agung Tirtayasa dan menolak kekuasaan Sultan Haji serta VOC.
+
+VOC kemudian meragukan kekuasaan mutlak Banten atas Lampung. Pengaruh Banten diwakili oleh pejabat bernama \'Jenang\' atau gubernur yang hanya mengurus perdagangan hasil bumi. Sementara itu, para Adipati Lampung tidak tunduk secara hirarkis pada Jenang.
+
+Pada masa Raffles tahun 1811, wilayah Semangka dikuasai dan Lampung tidak diserahkan kembali ke Belanda. Namun, setelah Raffles pergi, pada 1829 Belanda menunjuk residen di Lampung.
+
+Pada 1817, Radin Inten menjadi tokoh penting. Belanda mengirim Krusemen untuk membuat kesepakatan:
+1. Radin Inten menerima f. 1.200/tahun.
+2. Kedua saudaranya masing-masing menerima f. 600/tahun.
+3. Radin Inten tidak boleh memperluas wilayahnya lagi.
+
+Namun, perjanjian itu dilanggar. Tahun 1825, Radin Inten membunuh Asisten Residen Leliever. Karena Belanda sibuk menghadapi Perang Diponegoro (1825–1830), tidak ada tindakan lanjut. Setelah Radin Inten wafat, ia digantikan oleh putranya, Radin Imba Kusuma.
+
+Pasca-Perang Diponegoro, Belanda menyerang Radin Imba Kusuma tahun 1833, tetapi gagal. Baru pada 1834, dengan kekuatan penuh, Belanda berhasil menguasai benteng Radin Imba Kusuma. Ia lari ke Lingga, namun ditangkap rakyat dan dibuang ke Timor.
+
+Perlawanan rakyat terus berlanjut. Upaya damai Belanda dengan memberikan hadiah tidak berhasil. Mereka merekrut tentara lokal untuk menjaga Telukbetung dan sekitarnya. Putra Radin Imba, Radin Inten II, melanjutkan perlawanan hingga akhirnya ditangkap dan dibunuh oleh tentara Belanda dari Batavia.
+
+Setelah itu, Belanda semakin kuat di Lampung. Perkebunan kopi, karet, tembakau, kelapa sawit mulai dikembangkan. Tahun 1913 dibangun jalur kereta api dari Telukbetung ke Palembang.
+
+Menjelang kemerdekaan Indonesia 17 Agustus 1945, masyarakat Lampung aktif berjuang melawan penjajah. Hingga akhirnya pada tahun 1964, Karesidenan Lampung resmi ditetapkan sebagai Daerah Tingkat I Provinsi Lampung."</string>
+    <string name="wakilGubernur">Wakil Gubernur Lampung</string>
+    <string name="btnAjukan">Kirim Permohonan</string>
+    <string name="setting">Tema</string>
+    <string name="news_thumbnail_description">News Thumbnail</string>
+    <string name="berita1">Berita</string>
+    <string name="JudulBerita2">Pemprov Lampung Dorong Kolaborasi, Hadapi Pesatnya Kemajuan Teknologi dan Informasi</string>
+    <string name="berita2">Berita2</string>
+    <string name="news_date_text_2">16/07/2025</string>
+    <string name="thumbnail_berita_ketiga">Thumbnail berita ketiga</string>
+    <string name="judulberita3">Tinjau MPLS, Gubernur Lampung Dorong Peningkatan Pendidikan Berkualitas dan Merata</string>
+    <string name="tanggalberita3">16/07/2025</string>
+    <string name="judulberita4">PERWOSI Lampung Resmi Dilantik, Gubernur: Saatnya Perempuan Lampung Bersinar Lewat Olahraga</string>
+    <string name="tanggalberita5">03/07/2025</string>
+    <string name="judulberita5">Pemprov Lampung Dorong Transparansi dan Investasi Lewat Dua Raperda Strategis</string>
+    <string name="JudulBeritaDua">Pemprov Lampung Dorong Kolaborasi, Hadapi Pesatnya Kemajuan Teknologi\ndan Informasi</string>
+    <string name="beritaselengkapnya">beritaselengkapnya</string>
+    <string name="calendar_icon">Calendar Icon</string>
+    <string name="_16_07_2025">16/07/2025</string>
+    <string name="person_icon">Person Icon</string>
+    <string name="oleh_tim_it">Oleh TIM IT</string>
+    <string name="teksisiberitadua"><![CDATA[Bandar Lampung --- Pemerintah Provinsi Lampung menyambut baik terbentuknya kepengurusan Persatuan Pewarta Warga Indonesia (PPWI) Provinsi Lampung yang pelantikannya dilaksanakan di Balai Keratun lt.3 Kantor Gubernur Lampung, Rabu (16/07/2025).\n\nGubernur Lampung dalam sambutan tertulis yang disampaikan oleh Kepala Dinas Kominfotik Provinsi Lampung, Ganjar Jationo menyambut baik kolaborasi yang tengah dibangun antara Pemerintah Provinsi Lampung dengan berbagai kalangan, termasuk Persatuan Pewarta Warga Indonesia (PPWI) Provinsi Lampung.\n\n\"Provinsi Lampung membuka diri. Pak Gubernur dalam berbagai kesempatan mengungkapkan pentingnya kita berkolaborasi dari perspektif demokrasi. Para pakar bilang pers itu pilar ke empat demokrasi dari perspektif kebijakan publik. Media itu bagian dari apa yang disebut pentahelix. Pemerintah, dunia usaha, akademisi, komunitas dan media,\" ucapnya.\n\nDengan semakin pesatnya perkembangan teknologi, dimana relevansi keberadaan media sangat penting, Gubernur juga menekankan pentingnya  meningkatkan pengetahuan digital di semua lini.\n\n\"Kita yang harus meningkatkan level literasi kita, bukan hanya warga tetapi kita. Kita harus tidak bosan-bosan membangun public awareness bahwa dunia ini sudah berubah yang kita cari kolaborasi tanpa harus menggurus identitas kita masing-masing,\" tegasnya.\n\nDi era gempuran dunia informasi yang semakin berkembang, Gubernur mengajak seluruh pihak untuk turut serta memperkuat rasa bela negara dan kedaulatan digital.\n\n\"Rasa bela negara dan kedaulatan digital itu memang harus kita jaga. Kita beri makna wawasan kebangsaan ini dengan bentuk-bentuk yang lebih segar,\" tegasnya.\n\n\"Ini adalah tugas berat supaya identitas kebangsaan kita tidak luntur. Jangan karena persoalan-persoalan mikro kita mudah dipecah belah,\" tambahnya.\n\nGubernur juga mengajak seluruh pihak untuk terus berkolaborasi dalam upaya membangun daerah, sehingga provinsi Lampung terus bertumbuh dan menjadi Provinsi yang memiliki daya saing.\n\n\"Masing-masing organisasi punya kekhasannya, kita tidak saling menggusur nilai kita masing-masing tapi kita memberi kontribusi yang terbaik, menghadirkan yang terbaik baik dari PPWI, Pemprov, akademisi dan lain-lain sehingga kualitas hidup berbangsa kita semakin baik, kualitas kita menghadapi masalah tidak mudah terpecah belah,\" pungkasnya.\n\nPelantikan Pengurus Persatuan Pewarta Warga Indonesia (PPWI) Se-Provinsi Lampung Masa Bakti 2024-2029 ini melantik Husin Muchtar sebagai Ketua DPD PPWI Provinsi Lampung berdasarkan Surat Keputusan Dewan Pengurus Nasional Persatuan Pewarta Warga Indonesia Nomor: 101/PPWI-NASIONAL/SK/XII-2024 Tentang Penunjukan dan Pengangkatan Kepengurusan PPWI Daerah Provinsi Lampung Masa Bakti 2024-2029.\n\nSelain melantik Dewan Pengurus Daerah PPWI Provinsi Lampung, Ketua Umum PPWI (Persatuan Pewarta Warga Indonesia) Wilson Lalengke juga melantik dan mengambil sumpah janji dari 12 Dewan Pengurus Cabang PPWI Provinsi Lampung. (Dinas Kominfotik Provinsi Lampung).]]></string>
+    <string name="TeksBerita2"><![CDATA[Bandar Lampung --- Pemerintah Provinsi Lampung menyambut baik terbentuknya kepengurusan Persatuan Pewarta Warga Indonesia (PPWI) Provinsi Lampung yang pelantikannya dilaksanakan di Balai Keratun lt.3 Kantor Gubernur Lampung, Rabu (16/07/2025).\n\nGubernur Lampung dalam sambutan tertulis yang disampaikan oleh Kepala Dinas Kominfotik Provinsi Lampung, Ganjar Jationo menyambut baik kolaborasi yang tengah dibangun antara Pemerintah Provinsi Lampung dengan berbagai kalangan, termasuk Persatuan Pewarta Warga Indonesia (PPWI) Provinsi Lampung.\n\n\"Provinsi Lampung membuka diri. Pak Gubernur dalam berbagai kesempatan mengungkapkan pentingnya kita berkolaborasi dari perspektif demokrasi. Para pakar bilang pers itu pilar ke empat demokrasi dari perspektif kebijakan publik. Media itu bagian dari apa yang disebut pentahelix. Pemerintah, dunia usaha, akademisi, komunitas dan media,\" ucapnya.\n\nDengan semakin pesatnya perkembangan teknologi, dimana relevansi keberadaan media sangat penting, Gubernur juga menekankan pentingnya  meningkatkan pengetahuan digital di semua lini.\n\n\"Kita yang harus meningkatkan level literasi kita, bukan hanya warga tetapi kita. Kita harus tidak bosan-bosan membangun public awareness bahwa dunia ini sudah berubah yang kita cari kolaborasi tanpa harus menggurus identitas kita masing-masing,\" tegasnya.\n\nDi era gempuran dunia informasi yang semakin berkembang, Gubernur mengajak seluruh pihak untuk turut serta memperkuat rasa bela negara dan kedaulatan digital.\n\n\"Rasa bela negara dan kedaulatan digital itu memang harus kita jaga. Kita beri makna wawasan kebangsaan ini dengan bentuk-bentuk yang lebih segar,\" tegasnya.\n\n\"Ini adalah tugas berat supaya identitas kebangsaan kita tidak luntur. Jangan karena persoalan-persoalan mikro kita mudah dipecah belah,\" tambahnya.\n\nGubernur juga mengajak seluruh pihak untuk terus berkolaborasi dalam upaya membangun daerah, sehingga provinsi Lampung terus bertumbuh dan menjadi Provinsi yang memiliki daya saing.\n\n\"Masing-masing organisasi punya kekhasannya, kita tidak saling menggusur nilai kita masing-masing tapi kita memberi kontribusi yang terbaik, menghadirkan yang terbaik baik dari PPWI, Pemprov, akademisi dan lain-lain sehingga kualitas hidup berbangsa kita semakin baik, kualitas kita menghadapi masalah tidak mudah terpecah belah,\" pungkasnya.\n\nPelantikan Pengurus Persatuan Pewarta Warga Indonesia (PPWI) Se-Provinsi Lampung Masa Bakti 2024-2029 ini melantik Husin Muchtar sebagai Ketua DPD PPWI Provinsi Lampung berdasarkan Surat Keputusan Dewan Pengurus Nasional Persatuan Pewarta Warga Indonesia Nomor: 101/PPWI-NASIONAL/SK/XII-2024 Tentang Penunjukan dan Pengangkatan Kepengurusan PPWI Daerah Provinsi Lampung Masa Bakti 2024-2029.\n\nSelain melantik Dewan Pengurus Daerah PPWI Provinsi Lampung, Ketua Umum PPWI (Persatuan Pewarta Warga Indonesia) Wilson Lalengke juga melantik dan mengambil sumpah janji dari 12 Dewan Pengurus Cabang PPWI Provinsi Lampung. (Dinas Kominfotik Provinsi Lampung).]]></string>
+    <string name="JudulBerita3">Tinjau MPLS, Gubernur Lampung Dorong Peningkatan Pendidikan Berkualitas dan Merata</string>
+    <string name="TeksBerita3">Bandar Lampung --- Gubernur Lampung, Rahmat Mirzani Djausal meninjau pelaksanaan kegiatan Masa Pengenalan Lingkungan Sekolah (MPLS) dan kegiatan belajar di Sekolah Menengah Atas (SMA) di Provinsi Lampung.\n\nDi awal tahun ajaran baru, Gubernur meninjau langsung pelaksanaan MPLS di SMAN 3 Bandar Lampung pada Selasa (15/7/2025). Hal ini mempertegas komitmen Gubernur Rahmat Mirzani Djausal untuk memajukan dunia pendidikan di Provinsi Lampung.\n\n"Saya sangat konsentrasi terhadap pendidikan, bagaimana mendidik masyarakat lampung, bagaimana mendidik anak-anak muda lampung agar menjadi generasi terbaik dalam 15 tahun kedepan," ungkap Gubernur.\n\nDalam kesempatan tersebut, Gubernur Mirza secara langsung memberikan arahan dan motivasi kepada peserta didik baru yang diterima di SMA Negeri 3 Bandar Lampung.\n\n"Pak Gubernur ucapkan, selamat menikmati masa-masa sekolah di SMA dan Insya Allah, kalian akan menjadi penerus generasi bangsa yang terbaik," kata Gubernur.\n\nIa juga menyampaikan bahwa Pemerintah Provinsi Lampung telah melakukan langkah besar di dunia pendidikan, dengan mengambil kebijakan menghapuskan uang komite di seluruh sekolah negeri jenjang SMA, SMK, SLB se-Provinsi Lampung. Melalui kebijakan ini, nantinya, kebutuhan operasional sekolah akan dialihkan melalui APBD Provinsi Lampung.\n\nLangkah ini ditempuh sebagai bentuk komitmen nyata Pemerintah Provinsi Lampung guna memastikan setiap anak di Provinsi Lampung dapat mengakses pendidikan yang berkualitas serta mewujudkan pendidikan yang adil dan merata bagi seluruh masyarakat.\n\n"Tidak ada lagi uang komite, kepala sekolah hanya mengandalkan dana BOS, tapi gak apa-apa. Saya juga (dulu) dididik tidak menggunakan AC," ujar Gubernur.\n\nJulia Syaputri salah seorang siswa baru yang berasal dari SMP Negeri 32 Bandar Lampung mengungkapkan kegembiraannya dapat diterima di jenjang pendidikan lanjutan dan bertemu secara langsung dengan Gubernur Lampung, yang menurutnya merupakan pengalaman yang tidak dialami setiap siswa.\n\n"Senang sekali bisa ketemu langsung sama Pak Gubernur," ucapnya. (Dinas Kominfotik Provinsi Lampung).</string>
+    <string name="TeksBerita4">Bandar Lampung --- Gubernur Lampung, Rahmat Mirzani Djausal mengajak kepada segenap pengurus Persatuan Wanita Olahraga Seluruh Indonesia (Perwosi) Provinsi Lampung untuk berkontribusi dalam pembangunan daerah dan menjadi motor penggerak perempuan dalam bidang olahraga.\n\n&quot;Kita hidup di era baru, di mana gaya hidup sehat bukan hanya tren, tapi kebutuhan. di tingkat daerah, kita masih punya pekerjaan rumah. Masih banyak potensi yang belum tergarap. Masih banyak talenta yang belum diberi panggung. Nah, di sinilah peran PERWOSI menjadi penting, sebagai motor penggerak sekaligus pelindung api semangat perempuan dalam olahraga,&quot; ucapnya.\n\nHal tersebut ditegaskan oleh Gubernur Lampung dalam sambutan tertulis yang dibacakan oleh Asisten Pemerintahan dan Kesra Setda Provinsi Lampung, M. Firsada pada kegiatan Pelantikan Pengurus Perwosi Provinsi Lampung Masa Bakti 2025-2029 di Balai Keratun lt. III Kantor Gubernur, Selasa (15/07/2025).\n\nDisamping sebagai motor penggerak pembangunan bidang olah raga, Gubernur menyatakan bahwa PERWOSI juga dapat menjadi wadah bagi para atlet wanita untuk mengukir prestasi.\n\n&quot;Kita sudah melihat bagaimana atlet-atlet perempuan Indonesia, seperti Greysia Polii, Apriyani Rahayu, hingga Lindswell Kwok, mampu mengharumkan nama bangsa di mata dunia. Mereka adalah bukti bahwa perempuan bisa jadi juara, bisa menjadi inspirasi, bisa menjadi pionir perubahan. PERWOSI adalah wadah emas untuk melahirkan lebih banyak Greysia dan Apriyani dari Lampung. Melalui program-program yang inovatif dan tepat sasaran,&quot; tegasnya.\n\nGubernur berharap pelantikan ini bukan sekadar seremonial semata melainkan tanggung jawab dan amanah yang harus dijalankan dengan sepenuh hati.\n\n&quot;Ini adalah panggilan tanggung jawab, sebuah amanah yang jika dijalankan dengan hati, akan menjadi cahaya perubahan positif bagi perempuan-perempuan Lampung yang ingin bergerak, berkarya, dan bersinar di dunia olahraga,&quot; tegasnya.\n\nDalam kegiatan tersebut, Irene Fransisca Giri dilantik sebagai Ketua PERWOSI Provinsi Lampung Masa Bakti 2025-2029 bersama pengurus lainnya berdasarkan Surat Keputusan Ketua Umum PERWOSI Nomor : 03 Tahun 2025 tentang Susunan Personalia Pengurus Provinsi Persatuan Wanita Olahraga Seluruh Indonesia (Perwosi) Lampung Masa Bakti Tahun 2025-2029.\n\nPelantikan Pengurus Perwosi Provinsi Lampung Masa Bakti 2025-2029 dilakukan oleh Ketua Koni Provinsi Lampung yang diwakili oleh Wakil Ketua Umum II KONI Provinsi Lampung, Riagus Ria dan disaksikan langsung oleh Ketua pelindung PERWOSI (Persatuan Wanita Olahraga Seluruh Indonesia) Provinsi Lampung Purnama Wulan Sari Mirza. (Dinas Kominfotik Provinsi Lampung).</string>
+    <string name="pemprov_lampung_dorong_transparansi_dan_investasi_lewat_dua_raperda_strategis">Pemprov Lampung Dorong Transparansi dan Investasi Lewat Dua Raperda Strategis</string>
+    <string name="_03_07_2025">03/07/2025</string>
+    <string name="TeksBerita5">Bandar Lampung --- Wakil Gubernur Lampung, Jihan Nurlela mengikuti Rapat Paripurna DPRD Provinsi Lampung yang dipimpin oleh Ketua DPRD Provinsi Lampung Ahmad Giri Akbar, bertempat di Ruang Sidang DPRD Provinsi Lampung, Senin (30/06/2025).\n\nRapat Paripurna DPRD Provinsi Lampung dilaksanakan dalam rangka Penjelasan Pembentukan Perubahan Program Peraturan Daerah (PROPEMPERDA) Provinsi Lampung Tahun 2025 oleh Badan Pembentukan Peraturan Daerah (BAPEMPERDA), Pembicaraan Tingkat I Penyampaian Raperda tentang Pertanggungjawaban Pelaksanaan APBD Provinsi Lampung Tahun Anggaran 2024 serta Pembicaraan Tingkat I Penyampaian terhadap 2 (Dua) Raperda Prakarsa Pemerintah Provinsi Lampung.\n\nTerkait Raperda tentang Pertanggungjawaban Pelaksanaan APBD Provinsi Lampung Tahun Anggaran 2024, Wakil Gubernur Lampung dalam kesempatan tersebut menyampaikan bahwa Penyampaian Rancangan Peraturan Daerah tentang Pertanggungjawaban Pelaksanaan APBD Provinsi Lampung Tahun Anggaran 2024 beserta lampiran telah diaudit oleh Badan Pemeriksa Keuangan (BPK) Republik Indonesia Perwakilan Provinsi Lampung, hal ini ditandai dengan telah diserahkannya Laporan Hasil Pemeriksaan (LHP) atas Laporan Keuangan Pemerintah Provinsi Lampung pada tanggal 23 Mei 2025.\n\n&quot;Berkat usaha dan komitmen kita bersama untuk mematuhi regulasi baik yang ditetapkan oleh pemerintah maupun pemerintah daerah yaitu petunjuk pelaksanaan teknis tentang kebijakan Akuntansi, Sistem Akuntansi serta Pernyataan Standar Akuntansi Pemerintah, Syukur Alhamdulillah Laporan Keuangan Pemerintah Provinsi Lampung Tahun Anggaran 2024 mendapat Opini Wajar Tanpa Pengecualian,&quot; ucapnya.\n\nProvinsi Lampung memperoleh opini Wajar Tanpa Pengecualian (WTP) yang ke-11 (sebelas) kalinya secara berturut-turut dari Badan Pemeriksa Keuangan Republik Indonesia.\n\n&quot;Prestasi ini dapat menjadi momentum untuk lebih mendorong terciptanya akuntabilitas dan tranparansi Pengelolaan Keuangan Daerah, sehingga akan menjadi kebanggaan bersama yang patut di pertahankan,&quot; tegasnya.\n\nSeiring era keterbukaan publik, Wagub menyadari bahwa kebutuhan masyarakat akan informasi semakin meningkat, sehingga telah menjadi tugas bersama untuk memenuhi kebutuhan tersebut dengan cara menyediakan informasi - informasi penting yang dibutuhkan masyarakat, termasuk didalamnya menyajikan informasi mengenai sumber daya keuangan yang dikelola oleh Pemerintah Provinsi Lampung Tahun Anggaran 2024.\n\nDalam kesempatan tersebut, Wagub juga menjelaskan terkait Rancangan Peraturan Daerah Tentang Pertanggungjawaban Pelaksanaan APBD Provinsi Lampung Tahun Anggaran 2024.\n\n&quot;Dari sisi pendapatan maupun belanja daerah secara umum dapat terlaksana, walaupun realisasi pendapatan daerah belum memenuhi target yang telah ditetapkan, begitu pula halnya disisi belanja daerah tidak terealisasi seluruhnya. Namun demikian, seluruh program prioritas yang telah ditetapkan secara umum telah dapat terlaksana dengan baik,&quot; jelasnya.\n\nMenurut Wagub, bahwa dari hasil pertanggungjawaban tersebut masih banyak yang perlu diperbaiki, namun demikian diperlukan peran aktif seluruh pihak yang terlibat dalam perbaikan tersebut.\n\n&quot;Menjadi tanggung jawab kita bersama untuk dapat mengambil bagian dengan melaksanakan peran dan tugasnya masing-masing agar berbagai aspek yang masih memerlukan pembenahan dan penyelesaian, dapat kita sempurnakan bersama pada masa-masa yang akan datang,&quot; tegasnya.\n\nTerkait Rancangan Peraturan Daerah Prakarsa Pemerintah Provinsi Lampung, Wagub menyampaikan bahwa terdapat 2 (dua) Rancangan Peraturan Daerah yaitu :\n\n1. Rencana Pembangunan Jangka Menengah Daerah (RPJMD) Provinsi Lampung Tahun 2025-2029.\n2. Pemberian Insentif dan Kemudahan Penanaman Modal.\n\n&quot;Kedua naskah Rancangan Peraturan Daerah tersebut diatas, telah kami sampaikan kepada Dewan yang Terhormat beberapa waktu yang lalu melalui Surat Gubernur Lampung Nomor : 100.3.1.2/032/03/2025 tanggal 20 Januari 2025,&quot; jelasnya.\n\nWagub Jihan juga menyampaikan bahwa Rancangan Peraturan Daerah ini merupakan hal yang sangat prioritas untuk segera dibahas dalam rangka menyusun arah kebijakan pembangunan daerah 5 (lima ) tahun ke depan, mendorong iklim usaha yang kondusif dan investasi yang akan berkontribusi dalam pembangunan daerah.\n\n&quot;Pemerintah pusat telah menyusun RPJMN Tahun 2025-2029 dengan Visi \'Bersama Indonesia Maju Menuju Indonesia Emas 2045\' RPJMN 2025-2029 menekankan pada Pertumbuhan berkelanjutan, penurunan kemiskinan dan mewujudkan Sumber Daya Manusia berkualitas. Pencapaian visi Presiden dilaksanakan melalui Asta Cita, yang didukung oleh 17 Program Prioritas,&quot; ucapnya.\n\n&quot;Mengacu pada RPJPD Tahun 2025-2045, pembangunan Provinsi Lampung ke depan tetap diarahkan pada peningkatan ekonomi dan pemerataan pendapatan masyarakat, kesempatan kerja, meningkatkan akses dan kualitas pelayanan publik serta daya saing daerah, dengan senantiasa memperhatikan aspek keberlanjutan dalam pemanfaatan ruang dan lingkungan,&quot; sambungnya.\n\nDengan mempedomani prinsip-prinsip perencanaan yang partisipatif, transparan dan akuntabel, serta keselarasan dengan RPJMN 2025—2029, pembangunan Provinsi Lampung 5 (lima) tahun ke depan mencanangkan Visi \'Lampung Maju Menuju Indonesia Emas\', yang dijabarkan melalui Tiga Cita, yaitu : (1) Mendorong Pertumbuhan Ekonomi yang Inklusif, Mandiri dan Inovatif; (2) Memperkuat Sumber Daya Manusia yang Unggul dan Produktif; serta (3) Meningkatkan Kehidupan Masyarakat Beradab, Berkeadilan dan Berkelanjutan serta Tata Kelola Pemerintahan yang Efektif dan Berintegritas.\n\n&quot;RPJMD Provinsi Lampung Tahun 2025—2029 salah satunya memberikan kebijakan prioritas kepada optimalisasi potensi ekonomi desa dengan membangun ekosistem ekonomi desa yang kuat. Desa merupakan tulang punggung ekonomi Lampung, uang harus berputar di desa, maka ekonomi desa akan tumbuh dan masyarakatnya makin sejahtera,&quot; jelas Wakil Gubernur.\n\nSelain itu, Wagub juga menyampaikan bahwa Lampung akan menjadi Lumbung Pangan Nasional dan inisiasi Lumbung Energi Terbarukan.\n\n&quot;Untuk menjaga daya beli masyarakat, maka kebijakan stabilisasi harga pangan dan efisiensi tataniaga komoditas pertanian juga menjadi program prioritas dalam lima tahun ke depan,&quot; tegasnya.\n\nMenurut Wagub, dukungan terhadap program-program Pemerintah Pusat juga menjadi bagian penting dalam RPJMD, terutama Program Makan Bergizi Gratis.\n\n&quot;Program ini selain bertujuan untuk meningkatkan kualitas SDM, juga memberikan dampak yang besar dengan meningkatnya permintaan produk pangan lokal,&quot; lanjutnya.\n\nWagub juga menjelaskan bahwa Sejalan dengan arah kebijakan dalam RPJMD Provinsi Lampung Tahun 2025-2029, penyampaian Rancangan Peraturan Daerah tentang Pemberian Insentif dan Kemudahan Penanaman Modal, bertujuan untuk :\n1. Meningkatkan pembangunan ekonomi berkelanjutan;\n2. Meningkatkan kemampuan daya saing dunia usaha daerah;\n3. Mengolah ekonomi potensial menjadi kekuatan ekonomi riil dengan dana yang berasal baik dari dalam negeri maupun dari luar negeri; dan\n4. Meningkatkan kesejahteraan masyarakat.\nPemberian Insentif dan kemudahan dalam penanaman modal tentunya berlandaskan pada prinsip-prinsip kepastian hukum; kesetaraan; transparansi; akuntabilitas; dan efektif dan efisien.\n\nDiakhir, Wagub berharap pembahasan kedua rancangan Perda tersebut dapat berjalan baik, lancar, dan tepat waktu.\n\n&quot;Saya berharap agar pembahasan kedua Rancangan Perda tersebut dapat berjalan baik, lancar, dan tepat waktu. Atas perhatian dan terlaksananya pembahasan tersebut, kami mengucapkan terima kasih dan penghargaan yang setinggi- tingginya kepada Pimpinan dan seluruh Anggota DPRD yang Terhormat,&quot; pungkasnya.\n\nMelalui Rancangan Peraturan Daerah Prakarsa Pemerintah Provinsi Lampung yang telah disampaikan oleh Wakil Gubernur, Ketua DPRD Provinsi Lampung Ahmad Giri Akbar berharap peraturan daerah tersebut dapat bermanfaat bagi pertumbuhan ekonomi di Provinsi Lampung.\n\n&quot;Terhadap usulan Raperda ini mudah-mudahan ini menjadi Raperda yang bisa bermanfaat bukan hanya angka di dalam pertumbuhan ekonomi tapi juga rasa untuk masyarakat Provinsi Lampung,&quot; harapnya.\n\nDalam kesempatan tersebut, juga dilakukan Penyerahan Raperda tentang Pertanggungjawaban Pelaksanaan APBD Provinsi Lampung Tahun Anggaran 2024 oleh Wakil Gubernur Lampung, Jihan Nurlela kepada Ketua DPRD Provinsi Lampung Ahmad Giri Akbar.\n\nSetelah disampaikan Penjelasan Pembentukan Perubahan Program Peraturan Daerah (PROPEMPERDA) Provinsi Lampung Tahun 2025 oleh Juru Bicara Badan Pembentukan Peraturan Daerah (BAPEMPERDA) Budhi Condrowati, juga telah disetujui Pembentukan Perubahan Program Peraturan Daerah (PROPEMPERDA) Provinsi Lampung Tahun 2025 oleh seluruh anggota DPRD Provinsi Lampung. (Dinas Kominfotik Provinsi Lampung).</string>
+    <string name="news_title_text">Langkah Nyata PKK Lampung Wujudkan Keluarga Tangguh Lewat Desa TAPIS</string>
+    <string name="news_date_text">17/07/2025</string>
+    <string name="byPemprov">PEMERINTAH\nPROVINSI LAMPUNG</string>
+    <string name="ubah_kata_sandi">Ubah Kata Sandi</string>
+    <string name="kata_sandi_sebelumnya">Kata Sandi Sebelumnya*</string>
+    <string name="kata_sandi_baru">Kata Sandi Baru*</string>
+    <string name="konfirmasi_kata_sandi_baru">Konfirmasi Kata Sandi Baru*</string>
+    <string name="ubah_kata_sandi1">Ubah Kata Sandi</string>
+    <string name="tombol_kembali5">Tombol kembali</string>
+    <string name="desctoggle">Toggle password visibility</string>
+    <string name="detail">Detail</string>
+    <string name="btnSanggahan">Kirim Sanggahan</string>
+    <string name="jdlDetailSanggahan">Detail Sanggakan</string>
+    <string name="referensiSanggahan">Referensi Sanggahan</string>
+    <string name="lampiranSanggahan">Lampiran Sanggahan</string>
+    <string name="detail_permohonan">Detail Permohonan</string>
+    <string name="sedang_diproses">Sedang Diproses</string>
+    <string name="id_permohonan092736">ID PERMOHONAN : #092736</string>
+    <string name="senin_09_november_2025">Senin, 09 November 2025</string>
+    <string name="_09_15">09.15</string>
+    <string name="instansi_tujuan_permohonan_dokumen">Instansi Tujuan Permohonan Dokumen</string>
+    <string name="biro">Biro...</string>
+    <string name="tujuan_instansi_permohonan_dokumen">Tujuan Instansi Permohonan Dokumen</string>
+    <string name="namabiro">Biro...</string>
+    <string name="judul_dokumen_informasi">Judul Dokumen Informasi</string>
+    <string name="isi_judul_dokumen_informasi">Isi Judul Dokumen Informasi</string>
+    <string name="tujuan_informasi">Tujuan Informasi</string>
+    <string name="tujuan_informasi_untuk">Tujuan Informasi untuk...</string>
+    <string name="cara_memperoleh_informasi">Cara Memperoleh Informasi</string>
+    <string name="membaca">Membaca</string>
+    <string name="mendapatkan_salinan_informasi">Mendapatkan Salinan Informasi</string>
+    <string name="softcopy">Softcopy</string>
+    <string name="cara_mendapatkan_salinan_informasi">Cara Mendapatkan Salinan Informasi</string>
+    <string name="emaill">Email</string>
+    <string name="ditolak">Ditolak</string>
+    <string name="id_permohonan_0927377">ID PERMOHONAN : #092737</string>
+    <string name="_11_15">11.15</string>
+    <string name="ajukan_sanggahan">Ajukan Sanggahan</string>
+    <string name="diterima">Diterima</string>
+    <string name="id_permohonan_0927388">ID PERMOHONAN : #092738</string>
+    <string name="_13_00">13.00</string>
+    <string name="detail_sanggahan">Detail Sanggahan</string>
+    <string name="id_detail_sanggahan_092738">ID SANGGAHAN : 092738</string>
+    <string name="id_detail_sanggahan_092737">ID SANGGAHAN : 092737</string>
+    <string name="id_detail_sanggahan_092736">ID SANGGAHAN : 092736</string>
+    <string name="referensi_keberatan">Referensi Keberatan</string>
+    <string name="isi_referensi">Isi Referensi....</string>
+    <string name="alasan_keberatan">Alasan Keberatan</string>
+    <string name="keberatan_karena">Saya keberatan karena....</string>
+    <string name="lampiran_referensi">Lampiran Referensi</string>
+    <string name="lihat_file">Lihat File</string>
+    <string name="permohonan_sebelumnya">Permohonan Sebelumnya</string>
+    <string name="contohpermohonan1">Judul Permohonan:\nPermohonan Data Proyek\nPembangunan Jalan di Lampung</string>
+    <string name="contohpermohonan2">Judul Permohonan:\nPermohonan Laporan Keuangan\nPemprov Lampung 2024 </string>
+    <string name="contohpermohonan3">Judul Permohonan:\nPermohonan Daftar Pejabat\nEselon II Pemprov Lampung</string>
+    <string name="contohpermohonan4">Judul Permohonan:\nPermohonan Salinan Perda\nPenataan Ruang Lampung\nTerbaru</string>
+    <string name="biro_administrasi_pembangunan_daerah">Biro Administrasi Pembangunan Daerah</string>
+    <string name="contohtujuan1">Tujuan Infromasi untuk mengetahui\ndaftar dan lokasi proyek pembangunan\njalan di Provinsi Lampung.</string>
+    <string name="contohpermohonandetail1">Permohonan Data Proyek\nPembangunan Jalan di Lampung</string>
+    <string name="biro_keuangan_dan_aset_daerah">Biro Keuangan dan Aset Daerah</string>
+    <string name="contohpermohonandetail2">Permohonan Laporan Keuangan\nPemprov Lampung 2024 </string>
+    <string name="badan_kepegawaian_daerah_bkd_provinsi_lampung">Badan Kepegawaian Daerah (BKD) Provinsi Lampung</string>
+    <string name="daftar_pejabat_eselon_ii_pemerintah_provinsi_lampung">Daftar Pejabat Eselon II\nPemerintah Provinsi Lampung</string>
+    <string name="tujuan_informasi_untuk_mengetahui_nama_ndan_jabatan_terkini_pejabat_neselon_ii_di_lingkungan_pemprov_lampung">Tujuan informasi untuk mengetahui nama\ndan jabatan terkini pejabat\neselon II di lingkungan Pemprov Lampung.</string>
+    <string name="contohsanggahan1">Sanggahan :\nMohon tinjau ulang\npenolakan ini,\nmengingat detail proyek\npembangunan jalan adalah\nbentuk transparansi yang\nharus diakses publik.</string>
+    <string name="sanggahan1">Sanggahan :\nLaporan keuangan bukan\ninformasi yang dikecualikan,\nmaka kami menuntut\nhak akses terhadapnya.</string>
+    <string name="sanggahan2">Sanggahan :\nKami meminta penjelasan\nalasan pengecualian Laporan\nKeuangan 2024, mengingat\nini informasi terbuka.</string>
+    <string name="sanggahan3">Sanggahan :\nKami menyanggah\nhal tersebut</string>
+    <string name="Sanggahan4">Sanggahan :\nKami menyanggah penolakan,\nkarena Laporan Keuangan\nadalah informasi publik\nyang wajib diumumkan\nberkala sesuai UU KIP.</string>
+    <string name="referensi1">Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik, Pasal 9 ayat (2)\nhuruf b.</string>
+    <string name="isikeberatan1">Saya keberatan karena Laporan Keuangan adalah informasi publik yang wajib disediakan secara\nberkala dan bukan termasuk informasi yang\ndikecualikan berdasarkan UU KIP.</string>
+</resources>

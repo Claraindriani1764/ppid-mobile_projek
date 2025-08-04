@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PPID" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Warna Primer & Sekunder -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="stroke">@color/stroke</item>
+
+        <!-- Teks dan Latar -->
+        <item name="text_primary">@color/text_primary</item>
+        <item name="text_number">@color/text_number</item>
+        <item name="background_main">@color/background_main</item>
+        <item name="surface_color">@color/surface_color</item>
+        <item name="text_secondary">@color/text_secondary</item>
+        <item name="hint_color">@color/hint_color</item>
+        <item name="background_detail">@color/background_detail</item>
+
+        <!-- Komponen -->
+        <item name="button_background">@color/button_background</item>
+        <item name="icon_color">@color/icon_color</item>
+        <item name="card_background">@color/card_background</item>
+
+        <!-- Navigasi -->
+        <item name="top_bar_color">@color/top_bar_color</item>
+        <item name="bottom_bar_color">@color/bottom_bar_color</item>
+        <item name="android:navigationBarColor">@color/bottom_bar_color</item>
+        <item name="bottomNavigationStyle">@style/Widget.BottomNavigation</item>
+
+    </style>
+
+    <style name="Theme.PPID" parent="Base.Theme.PPID" />
+
+</resources>
+

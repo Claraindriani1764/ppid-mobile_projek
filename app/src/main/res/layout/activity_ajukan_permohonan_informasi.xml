@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainAjukanPermohonanInformasi"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AjukanPermohonanInformasiActivity"
+    android:background="?attr/background_main">
+
+    <TextView
+        android:id="@+id/AjukanPermohonanInformasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:text="@string/AjukanPermohonanInformasi"
+        android:textAlignment="center"
+        android:textColor="?attr/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginStart="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/btnBack"
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/baseline_arrow_back_ios_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/AjukanPermohonanInformasi"
+        app:layout_constraintVertical_bias="0.0">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/informasiPermohonan"
+                android:layout_width="287dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:text="@string/informasiPermohonan"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/AnggaranPengelolaanInformasi"
+                tools:ignore="VisualLintLongText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/dropdownPilihInstansi"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:orientation="vertical"
+                app:hintEnabled="false"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/informasiPermohonan">
+
+                <AutoCompleteTextView
+                    android:id="@+id/dropdownInstansi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_border_ripple"
+                    android:inputType="text"
+                    android:hint="@string/dropdownPilihInstansi"
+                    android:textColorHint="?attr/hint_color"
+                    android:minHeight="48dp"
+                    android:textSize="14sp"
+                    tools:ignore="LabelFor,SpeakableTextPresentCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/jdlDokumenInformasi"
+                android:layout_width="287dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:text="@string/jdlDokumenInformasi"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                app:layout_constraintTop_toBottomOf="@id/dropdownPilihInstansi"
+                tools:ignore="VisualLintLongText" />
+
+            <EditText
+                android:id="@+id/inputJdlDokumen"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:autofillHints="username"
+                android:background="@drawable/button_border_ripple"
+                android:hint="@string/jdlDokumenInformasi"
+                android:textColorHint="?attr/hint_color"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/jdlDokumenInformasi"
+                tools:ignore="TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+            <TextView
+                android:id="@+id/tujuanInformasi"
+                android:layout_width="287dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:text="@string/tujuanInformasi"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                app:layout_constraintTop_toBottomOf="@id/jdlDokumenInformasi"
+                tools:ignore="VisualLintLongText" />
+
+            <EditText
+                android:id="@+id/inputTujuanInformasi"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:autofillHints="username"
+                android:background="@drawable/button_border_ripple"
+                android:textColorHint="?attr/hint_color"
+                android:hint="@string/tujuanInformasi"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tujuanInformasi"
+                tools:ignore="TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+            <TextView
+                android:id="@+id/caraMemperolehInformasi"
+                android:layout_width="287dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:text="@string/caraMemperolehInformasi"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/inputTujuanInformasi"
+                tools:ignore="VisualLintLongText" />
+
+            <RadioGroup
+                android:id="@+id/radioGroupTipe1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.175"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/caraMemperolehInformasi">
+
+                <RadioButton
+                    android:id="@+id/radioMelihat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioMelihat"
+                    android:textSize="16sp"/>
+
+                <RadioButton
+                    android:id="@+id/radioMendengarkan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioMendengarkan"
+                    android:textSize="16sp"/>
+
+                <RadioButton
+                    android:id="@+id/radioMembaca"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioMembaca"
+                    android:textSize="16sp"/>
+
+                <RadioButton
+                    android:id="@+id/radioMencatat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioMencatat"
+                    android:textSize="16sp"/>
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/mendapatSalinanInformasi"
+                android:layout_width="287dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:text="@string/mendapatSalinanInformasi"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/inputTujuanInformasi"
+                tools:ignore="VisualLintLongText" />
+
+            <RadioGroup
+                android:id="@+id/radioGroupTipe2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginStart="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.175"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/mendapatSalinanInformasi">
+
+                <RadioButton
+                    android:id="@+id/radioSoftcopy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioSoftcopy"
+                    android:textSize="16sp"/>
+
+                <RadioButton
+                    android:id="@+id/radioHardcopy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioHardcopy"
+                    android:textSize="16sp"/>
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/caraMendapatSalinanInformasi"
+                android:layout_width="287dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="4dp"
+                android:padding="8dp"
+                android:text="@string/caraMendapatSalinanInformasi"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/radioGroupTipe2"
+                tools:ignore="VisualLintLongText" />
+
+            <RadioGroup
+                android:id="@+id/radioGroupTipe3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.175"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/mendapatSalinanInformasi">
+
+                <RadioButton
+                    android:id="@+id/radioMengambilLangsung"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioMengambilLangsung"
+                    android:textSize="16sp"/>
+
+                <RadioButton
+                    android:id="@+id/radioFaksimili"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioFaksimili"
+                    android:textSize="16sp"/>
+
+                <RadioButton
+                    android:id="@+id/radioEmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#F1F3FF"
+                    android:text="@string/radioEmail"
+                    android:textSize="16sp"/>
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/btnAjukan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="30dp"
+                android:layout_marginStart="30dp"
+                android:backgroundTint="#007ACC"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="@string/btnAjukan"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                app:layout_constraintTop_toBottomOf="@id/radioGroupTipe3" />
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

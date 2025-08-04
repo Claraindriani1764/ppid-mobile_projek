@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainAjukanSanggahan"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AjukanSanggahanActivity"
+    android:background="?attr/background_main">
+
+    <TextView
+        android:id="@+id/AjukanSanggahan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="23dp"
+        android:gravity="center"
+        android:text="Ajukan Sanggahan"
+        android:textAlignment="center"
+        android:textColor="?attr/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/baseline_arrow_back_ios_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="2dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/AjukanSanggahan">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Detail Sanggahan -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:layout_marginStart="20dp"
+                android:text="Detail Sanggahan"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/inputJdlSanggahan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/button_border_ripple"
+                android:hint="Detail Sanggahan"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp" />
+
+            <!-- Referensi Sanggahan -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:layout_marginStart="20dp"
+                android:text="Referensi Sanggahan"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/inputReferensiSanggahan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/button_border_ripple"
+                android:hint="Referensi Sanggahan"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp" />
+
+            <!-- Lampiran -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="20dp"
+                android:text="Lampiran Sanggahan"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/fileRulesTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="* Format: PNG/JPG/PDF\n* Ukuran minimum: 100 KB\n* Ukuran maksimum: 5 MB"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp"
+                android:layout_marginStart="20dp"/>
+
+            <LinearLayout
+                android:id="@+id/filePickerLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPilihFile"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Pilih File"
+                    android:textColor="@android:color/white"
+                    app:icon="@drawable/baseline_drive_folder_upload_24"
+                    app:iconGravity="textStart"
+                    app:iconPadding="12dp"
+                    app:cornerRadius="50dp"
+                    app:backgroundTint="#22315B" />
+
+                <TextView
+                    android:id="@+id/fileNameTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Belum ada file dipilih"
+                    android:textSize="13sp"
+                    android:layout_marginTop="6dp"/>
+
+                <Button
+                    android:id="@+id/btnSanggahan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="30dp"
+                    android:layout_marginStart="30dp"
+                    android:backgroundTint="#007ACC"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="@string/btnSanggahan"
+                    android:textAllCaps="true"
+                    android:textColor="#FFFFFF"
+                    app:layout_constraintTop_toBottomOf="@id/radioGroupTipe3" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

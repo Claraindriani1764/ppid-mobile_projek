@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainKetentuanPengguna"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".KetentuanPenggunaActivity"
+    android:background="?attr/background_main">
+
+    <TextView
+        android:id="@+id/ketentuanPengguna"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:text="@string/ketentuanPengguna"
+        android:textAlignment="center"
+        android:textColor="?attr/text_primary"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/btnBack"
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/baseline_arrow_back_ios_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="#22315B"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@+id/ketentuanPengguna"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_umum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/umum"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:gravity="center"
+                android:padding="12dp"
+                android:minHeight="56dp"
+                android:background="@drawable/textview_background"
+                />
+
+            <TextView
+                android:id="@+id/tv_content_ketentuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_3_pengguna_adalah_siapa_saja_yang_memanfaatkan_layanan_sip_ppid_baik_sebagai_individu_maupun_lembaga_n_n2_dengan_menggunakan_layanan_ini_pengguna_menyetujui_sepenuhnya_persyaratan_dan_ketentuan_layanan_yang_diuraikan_di_dalam_dokumen_ini_jika_pengguna_tidak_menyetujui_persyaratan_dan_ketentuan_layanan_ini_harap_jangan_gunakan_layanan_ini"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginTop="16dp"
+                />
+
+            <TextView
+                android:id="@+id/tv_ketentuan_pengguna_bawah_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ketentuanPengguna"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:gravity="center"
+                android:padding="12dp"
+                android:minHeight="56dp"
+                android:background="@drawable/textview_background"
+                android:layout_marginTop="32dp"
+                />
+
+            <TextView
+                android:id="@+id/tv_additional_ketentuan_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_2_seluruh_sumber_data_dan_informasi_yang_disimpan_direkom_diolah_pada_layanan_ini_termasuk_validasi_dan_verifikasi_keabsahannya_sepenuhnya_menjadi_tanggung_jawab_dari_pengguna_layanan_n_n2_operasional_pengelolaan_seluruh_data_dan_informasi_mencakup_pemutakhiran_data_dan_informasi_dimaksud_sepenuhnya_menjadi_tanggung_jawab_dari_pengguna_sesuai_hak_akses_masing_masing_n_n3_pengguna_dilarang_mendistribusikan_data_dan_informasi_dari_layanan_ini_kepada_pihak_ketiga_kecuali_telah_mendapat_ijin_resmi_dan_tertulis_dari_pengelola_n_n4_pengguna_berkewajiban_memahami_dan_mematuhi_kebijakan_privasi_data_dan_informasi_dan_kebijakan_keamanan_yang_ditetapkan_oleh_pengelola"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                />
+
+            <TextView
+                android:id="@+id/tv_kebijakan_privasi_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/kebijakan_privasi_data_amp_informasi"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:padding="12dp"
+                android:minHeight="56dp"
+                android:background="@drawable/textview_background"
+                android:layout_marginTop="32dp"
+                />
+
+            <TextView
+                android:id="@+id/tv_kebijakan_privasi_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_1_untuk_menggunakan_layanan_pengguna_akan_diberikan_sebuah_akun_tertentu_sesuai_dengan_prosedur_yang_berlaku_pengguna_dilarang_menggunakan_akun_milik_pihak_lain_tanpa_izin_n_n2_pengelola_akan_mengakhiri_akses_akun_pengguna_layanan_bila_menurut_pertimbangan_pengelola_bahwa_pengguna_telah_melanggar_persyaratan_dan_ketentuan_layanan_n_n3_saat_melakukan_proses_permintaan_dan_aktivasi_akun_pengguna_harus_memberikan_informasi_yang_lengkap_dan_akurat_pengguna_secara_sendiri_bertanggung_jawab_atas_aktivitas_yang_dilakukan_akun_miliknya_dan_berkewajiban_mengamankan_kata_sandi_yang_dimilikinya_n_n4_pengguna_berkewajiban_segera_melaporkan_pengelola_apabila_terjadi_penyimpangan_keamanan_atau_penggunaan_tanpa_izin_atas_akun_miliknya_n_n5_pengelola_tidak_dapat_dimintakan_pertanggungjawaban_atas_kerugian_akibat_penggunaan_akun_pengguna_oleh_pihak_lain_pengguna_bertanggung_jawab_penuh_atas_kerugian_akibat_penggunaan_akun_pengguna_oleh_pihak_lain"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                />
+
+            <TextView
+                android:id="@+id/tv_perubahan_aturan_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/perubahan_aturan"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:gravity="center"
+                android:padding="12dp"
+                android:minHeight="56dp"
+                android:background="@drawable/textview_background"
+                android:layout_marginTop="32dp"
+                />
+
+            <TextView
+                android:id="@+id/tv_perubahan_aturan_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/_5_"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
