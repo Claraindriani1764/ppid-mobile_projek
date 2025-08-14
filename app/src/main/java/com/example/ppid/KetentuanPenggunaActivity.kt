@@ -7,6 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.ppid.ui.auth.RegisterActivity
 
 class KetentuanPenggunaActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

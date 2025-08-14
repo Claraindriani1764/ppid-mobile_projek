@@ -6,7 +6,7 @@
     android:id="@+id/mainRegister"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".RegisterActivity"
+    tools:context=".ui.auth.RegisterActivity"
     android:background="?attr/background_main">
 
     <TextView
@@ -98,6 +98,22 @@
                 tools:ignore="TextContrastCheck" />
 
             <EditText
+                android:id="@+id/inputPekerjaan"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:autofillHints="text"
+                android:background="@drawable/button_border_ripple"
+                android:hint="Pekerjaan"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/inputNIK"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
                 android:id="@+id/inputAlamat"
                 android:layout_width="match_parent"
                 android:layout_height="54dp"
@@ -110,7 +126,7 @@
                 android:textSize="14sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/inputNIK"
+                app:layout_constraintTop_toBottomOf="@id/inputPekerjaan"
                 tools:ignore="TextContrastCheck" />
 
             <com.google.android.material.textfield.TextInputLayout
@@ -137,7 +153,7 @@
                     android:textSize="14sp"
                     tools:ignore="SpeakableTextPresentCheck" />
 
-        </com.google.android.material.textfield.TextInputLayout>
+            </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/dropdownKotaLayout"
@@ -151,17 +167,17 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent">
 
-            <AutoCompleteTextView
-                android:id="@+id/dropdownKota"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@drawable/button_border_ripple"
-                android:inputType="text"
-                android:hint="@string/dropdownKotaLayout"
-                android:minHeight="48dp"
-                android:padding="12dp"
-                android:textSize="14sp"
-                tools:ignore="SpeakableTextPresentCheck" />
+                <AutoCompleteTextView
+                    android:id="@+id/dropdownKota"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_border_ripple"
+                    android:inputType="text"
+                    android:hint="@string/dropdownKotaLayout"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:textSize="14sp"
+                    tools:ignore="SpeakableTextPresentCheck" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -225,6 +241,22 @@
 
             </RadioGroup>
 
+            <EditText
+                android:id="@+id/inputNamaLembaga"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:autofillHints="text"
+                android:background="@drawable/button_border_ripple"
+                android:hint="Nama Lembaga (Opsional)"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/radioGroupTipe"
+                tools:ignore="TextContrastCheck" />
+
             <TextView
                 android:id="@+id/txt_daftarInformasiLogin"
                 android:layout_width="wrap_content"
@@ -237,7 +269,7 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintHorizontal_bias="0.126"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/radioGroupTipe" />
+                app:layout_constraintTop_toBottomOf="@id/inputNamaLembaga" />
 
             <TextView
                 android:id="@+id/informasiLoginBox"
@@ -255,37 +287,37 @@
                 app:layout_constraintTop_toBottomOf="@id/txt_daftarInformasiLogin"
                 tools:ignore="VisualLintLongText" />
 
-                <EditText
-                    android:id="@+id/inputEmail"
-                    android:layout_width="match_parent"
-                    android:layout_height="54dp"
-                    android:layout_marginTop="12dp"
-                    android:autofillHints="emailAddress"
-                    android:background="@drawable/button_border_ripple"
-                    android:hint="@string/inputEmail"
-                    android:inputType="textEmailAddress"
-                    android:padding="12dp"
-                    android:textSize="14sp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/informasiLoginBox"
-                    tools:ignore="TextContrastCheck" />
+            <EditText
+                android:id="@+id/inputEmail"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:autofillHints="emailAddress"
+                android:background="@drawable/button_border_ripple"
+                android:hint="@string/inputEmail"
+                android:inputType="textEmailAddress"
+                android:padding="12dp"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/informasiLoginBox"
+                tools:ignore="TextContrastCheck" />
 
-                <EditText
-                    android:id="@+id/inputUsernameDaftar"
-                    android:layout_width="match_parent"
-                    android:layout_height="54dp"
-                    android:layout_marginTop="12dp"
-                    android:autofillHints="username"
-                    android:background="@drawable/button_border_ripple"
-                    android:hint="@string/inputUsernameMasuk"
-                    android:inputType="text"
-                    android:padding="12dp"
-                    android:textSize="14sp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/inputEmail"
-                    tools:ignore="TextContrastCheck" />
+            <EditText
+                android:id="@+id/inputUsernameDaftar"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:autofillHints="username"
+                android:background="@drawable/button_border_ripple"
+                android:hint="@string/inputUsernameMasuk"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/inputEmail"
+                tools:ignore="TextContrastCheck" />
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
@@ -359,38 +391,55 @@
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
-                <Button
-                    android:id="@+id/btnRegister"
-                    android:layout_width="278dp"
-                    android:layout_height="57dp"
-                    android:layout_marginTop="28dp"
-                    android:backgroundTint="#007ACC"
-                    android:layout_gravity="center"
-                    android:padding="12dp"
-                    android:text="@string/btn_daftar"
-                    android:textSize="16dp"
-                    android:textColor="#FFFFFF"
-                    android:textStyle="bold"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintHorizontal_bias="0.496"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/inputKonfirmasiPasswordDaftar" />
+            <Button
+                android:id="@+id/btnPilihKtp"
+                android:layout_width="278dp"
+                android:layout_height="57dp"
+                android:layout_marginTop="28dp"
+                android:backgroundTint="#4CAF50"
+                android:layout_gravity="center"
+                android:padding="12dp"
+                android:text="Pilih Foto KTP"
+                android:textSize="16dp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.496"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/inputKonfirmasiPasswordDaftar" />
 
-                <TextView
-                    android:id="@+id/ketentuanPengguna"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:clickable="true"
-                    android:focusable="true"
-                    android:minHeight="48dp"
-                    android:text="@string/ketentuanPengguna"
-                    android:textColor="?attr/colorOnSecondary"
-                    android:textSize="16dp"
-                    android:background="?attr/selectableItemBackgroundBorderless"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/btnRegister" />
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="278dp"
+                android:layout_height="57dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#007ACC"
+                android:layout_gravity="center"
+                android:padding="12dp"
+                android:text="@string/btn_daftar"
+                android:textSize="16dp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.496"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnPilihKtp" />
+
+            <TextView
+                android:id="@+id/ketentuanPengguna"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:clickable="true"
+                android:focusable="true"
+                android:minHeight="48dp"
+                android:text="@string/ketentuanPengguna"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="16dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnRegister" />
         </LinearLayout>
     </ScrollView>
 </androidx.constraintlayout.widget.ConstraintLayout>
